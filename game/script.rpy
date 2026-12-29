@@ -58,7 +58,7 @@ image teacher_angry="images/teacher_angry.png"
 image sirea="images/sirea.png"
 image sirea_grad="images/sirea_grad.png"
 image sirea_happy="images/sirea_happy.png"
-image sirea_angry ="images/sirea_angry.png"
+image sirea_sad ="images/sirea_sad.png"
 
 # doctor:
 image doctor ="images/doctor.png"
@@ -103,10 +103,10 @@ image home1 ="images/home1.png"
 image home2 ="images/home2.png"
 image heaven ="images/heaven.png"
 image cafeteria ="images/cafeteria.png"
-
-
-
-
+image cafeteria1 ="images/cafeteria1.png"
+image cafeteria2 ="images/cafeteria2.png"
+image class1 ="images/class1.png"
+image class2 ="images/class2.png"
 
 
 
@@ -126,12 +126,8 @@ label start:
     play music "audio/heaven.mp3" fadein 1.0
     scene heaven with fade
     show angel at center:
-    A "It's time gurls!!!"
-    A "Pick one option :D"
+    A "Click here, darling"
     hide angel
-    stop music fadeout 2.0  
-
-    scene hospital with fade
     # game starts
     menu:
         "Option A":
@@ -139,7 +135,7 @@ label start:
         "Option B":
             jump b:
     stop music fadeout 2.0  
-
+    scene hospital with fade
     play music "audio/normal.mp3" fadein 1.0
     label a:        
             show doctor at center:
@@ -147,8 +143,8 @@ label start:
             hide doctor
 
             show mom at center:
-            o "Oh! my beautiful girl :D"
-            o "She got eyes and hair"
+            o "Omg! my beautiful girl :D"
+            o "She got your eyes and hair"
             show dad_cry at left:
             d "She is just as pretty as you"
             hide dad_cry
@@ -171,15 +167,15 @@ label start:
             hide marshall_baby
 
             #scene 3:
-            "After 12 years"
             scene home2 with fade
             show marshall at center
             b "Come fast or i'll go without you"
-            show melissa_normal with moveinright
+            show melissa_angry with moveinright
             m "I didn't ask you to wait for me!!"
             show mom with moveinright
             o"Don't forget your lunch kids!!"
-            hide melissa_normal
+            b "ofc! mom"
+            hide melissa_angry
             hide marshall
             hide mom
 
@@ -189,10 +185,11 @@ label start:
             s "So! how was your weekend?"
             show melissa_normal at center 
             m "Oh nthg! Marshall fried my brain all weekend"
+            m "He was talkin..."
             s "Oh quick jack's here"
             hide melissa_normal
             show melissa_shy at center
-            m "does my hair look fine? or my dress?"
+            m "does my hair look fine? and my dress?"
             show jack with moveinright
             j "Hello gurls!"
             j "Hello Melissa :D"
@@ -204,8 +201,9 @@ label start:
                         j "everything is fine! Have you submited your projects?"
                         hide jack
                         show jack_shy at right 
+                        j "well.."
                         j "I have completed everything, you can dm me for help...melissa ann"
-                        hide jack_shy
+                        hide jack_shy with moveinright
                     "Go to class":
                         j "bye melissa ann"    
                         hide jack
@@ -214,18 +212,21 @@ label start:
             show melissa_excited                    
             o"he knows my name!!"
             s "And!! your middle name too!!! aghhhhhhh"
-            s "My sixth sense says that he likes you back, also considering the fact that you talked with you in a public space"
-            o"Mom is gonna be sooo excited when she hears this!"
+            s "My sixth sense says that he likes you back, also considering the fact that he talked with you in a public space"
+            hide melissa_excited 
+            show melissa_shy at center
+            o"ohhh...stop!"
 
             hide sirea_happy
-            hide melissa_excited
+            hide melissa_shy
 
             #scene 5:
-            scene classroom1 with fade 
+            scene class1 with fade 
             show teacher with moveinright 
             t "Soo class!"
             t"Tomorrow is the last date to submit your project work"
-            "If you donot submit it tomorrow you won't graduate primary school...and will be stuck there"
+            t "If you donot submit it tomorrow you won't graduate primary school..."
+            t " you will be stuck there in the 6th grade for a year"
             show melissa_shocked at left 
             m"Tomorrow, I thought it was next monday!"
             t "Well, melissa you would have know if you paid more attention!"
@@ -244,10 +245,10 @@ label start:
             hide melissa_sad
             show teacher_angry at right         
             t "Class!! I'm gonna give you guys a last chance......till this friday"
-            t "If not noone is graduating sixth grade"
+            t "If not noone is graduating primary school"
             hide teacher_angry
 
-            scene classroom2
+            scene class2
             show sirea at center 
             s "That was close...I thought you're gonna get punished..."
             show melissa_normal
@@ -256,9 +257,9 @@ label start:
             hide sirea
             hide melissa_normal
 
-            scene classroom1
+            scene class1 with fade
             show teacher at center
-            t "Since, noone expect sirea and jack submitted their project..why don't you guys share your future goals with your friends!"
+            t "Since, noone expect sirea and jack submitted their project..why don't we share our future goals with your friends!"
             "Yesss, teacher I was wanna be a doctor....Me engineer!"
             t "why don't you go one by one?"
             menu:
@@ -293,7 +294,7 @@ label start:
 
             play music "audio/bell.mp3" fadein 1.0
             stop music fadeout 2.0
-            t "Okay class! Boys and girls.....friday is the last day if you all wanna graduate!!"
+            t "Okay class! Boys and girls.....friday is the last day if you all want to graduate!!"
             "Yes...teacher!!"
 
 
@@ -301,7 +302,7 @@ label start:
             show cafeteria with fade
             show sirea with moveinright 
             s "Gross food!"
-            show melissa_sad with moveinleft 
+            show melissa_normal with moveinleft 
             m "That's why I say bring your food from home"
             m "I got yummmy sandwhich"
             scene cafeteria1
@@ -313,18 +314,51 @@ label start:
             scene cafeteria
             m "Why do we even have to come to school! "
             m "Wish i could eat and sleep on the couch all day"
-            s "Do you know that while we're dreaming about our independent future"
-            s "Woman in Afghanistan can't study after the sixth grade soo while we graduate here...."
-            s "Life ends for them there"
-            hide melissa_sad 
-            show melissa_shocked at left 
-            m "So no school for them!!!"
-            s "Yess! sadly, they can't have a future"
-            m "That's awsesome"
+            s "Atleast.. we can dream...."
+            m "What?"
+            hide melissa_normal
+            show melissa_excited at left 
+            m "Whats your new fact?"
             hide sirea
-            show sirea_angry at right
-            s "What are you saying melissa??"
-            s "Is not having a future awsesome for you??!!"
+            show sirea_sad
+            s "Do you know that while we're dreaming about our independent future"
+            s "Woman in Afghanistan aren't allowed to study after the sixth grade soo while we graduate..education stops for them after primary school."
+            hide melissa_excited 
+            show melissa_normal at left 
+            m "why? what? "
+            m "How will they go to highschool or universities then?"
+            s "They don't!"
+            m "Bruh.. when? are you telling the history or something?"
+            s "No!, infact this started on your birth year...2021"
+            hide melissa_normal
+            show melissa_shocked at left 
+            m "What????"
+            s "yes, it still happens today"
+            hide sirea_sad
+            show sirea at right 
+            play music "audio/bell.mp3" fadein 1.0
+            stop music fadeout 2.0
+            s "Oh, see you soon " 
+            hide sirea with moveinright 
+            m "But sire.." 
+            hide melissa_shocked 
+
+            #scene 6 : The confusion    
+            show infirmary with fade 
+            show doctor at left 
+            show melissa_sad with moveinright 
+            doc "Hi, melissa"
+            m "Helloo nurse eli"
+            doc "Everything fine sweetheart..."
+            doc "You seem so off"
+            m "......."
+            m "Can i be a nurse oneday?"
+            m "Ofc baby! you can do anything and be anything you want"
+            
+        
+
+
+
             
 
 
