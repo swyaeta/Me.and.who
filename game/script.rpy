@@ -33,53 +33,72 @@ image melissa_sad = "images/melissa_sad.png"
 image melissa_grad = "images/melissa_grad.png"
 image melissa_shy = "images/melissa_shy.png"
 image melissa_angry = "images/melissa_angry.png"
+
 # Jack:
 image jack = "images/jack.png"
 image jack_shy = "images/jack_shy.png"
+
 # Mom:
 image mom = "images/mom.png"
+image mom_sad="images/mom_sad.png"
+image mom_happy="images/mom_happy.png"
+
 # Dad:
 image dad = "images/dad.png"
 image dad_cry = "images/dad_cry.png"
 image dad_shocked = "images/dad_shocked.png"
+
 # Marshall:
 image marshall = "images/marshall.png"
 image marshall_laugh = "images/marshall_laugh.png"
 image marshall_baby = "images/marshall_baby.png"
+
 # Teacher:
 image teacher = "images/teacher.png"
 image teacher_angry = "images/teacher_angry.png"
+
 # Sirea:
 image sirea = "images/sirea.png"
 image sirea_grad = "images/sirea_grad.png"
 image sirea_happy = "images/sirea_happy.png"
 image sirea_sad = "images/sirea_sad.png"
+
 # Doctor:
 image doctor = "images/doctor.png"
+
 # Angel:
 image angel = "images/angel.png"
+
 # Me:
 image me_burkha = "images/me_burkha.png"
 image me_normal = "images/me_normal.png"
 image me_sad = "images/me_sad.png"
 image me_shocked = "images/me_shocked.png"
 image me_bride = "images/me_bride.png"
+
 # Murad:
 image murad_normal = "images/murad.png"
+
 # Ahmad:
 image ahmad = "images/ahmad.png"
 image ahmad_sad = "images/ahmad.png"
+
 # Mâdar:
 image madar = "images/madar.png"
 image madar_burkha = "images/madar_burkha.png"
+
 # Pedar:
 image pedar = "images/pedar.png"
 image pedar_sad = "images/pedar_sad.png"
+
 # Khwahar:
 image khwahar = "images/khwahar.png"
+
 # Ostad:
 image ostad = "images/ostad.png"
 image ostad_angry = "images/ostad_angry.png"
+
+
 # BACKGROUNDS
 image hospital = "images/hospital.png"
 image home1 = "images/home1.png"
@@ -93,7 +112,7 @@ image class2 = "images/class2.png"
 image infirmary = "images/infirmary.png"
 image bedroom = "images/bedroom.png"
 image hallway = "images/hallway.png"
-
+image grad ="images/grad.png"
 
 # Starting
 label start:
@@ -352,6 +371,7 @@ label start:
     hide sirea_sad
     show sirea at right
     play sound "audio/bell.mp3"
+    stop music fadeout 2.0
     s "Oh, we should go."
     hide sirea with moveoutright
     m "Wait, Sirea..."
@@ -449,17 +469,182 @@ label start:
             m "Goodnight."
             hide melissa_angry
 
+# SCENE 10: bedroom
+scene bedroom with fade
+show melissa_normal at center
+m "..."
+show mom at right with moveinright
+o "Hi, baby..."
+o "Have you tried on your dress yet?"
+m "No, Mom..."
+hide melissa_normal
+show melissa_sad at center
+m "Mom?"
+o "Yes, sweetheart?"
+m "If I had been born in Afghanistan..."
+m "Would my life have been different today?"
+show mom_sad at right
+o "Sadly, yes. It could have been."
+o "..."
+m "..."
+m "Mom, can't we help them?"
+m "Can't we go there and tell them to let girls study?"
+o "I wish it were that simple, sweetheart."
+menu:
+    "But we have to do something!":
+        m "We can't just sit here and do nothing."
+        o "You're right. We shouldn't."
+        o "There are people trying to make things better."
+        o "We can support them, speak up, and make sure their stories are heard."
+    "I wish I could meet them.":
+        m "I wish I could talk to those girls."
+        m "I wonder what they want to become."
+        o "I'm sure they have so many dreams, Melissa."
+        o "And they deserve the chance to follow them."
+hide mom_sad
+show mom at right
+o "You know, learning and speaking up about these things matters too."
+o "You don't have to solve everything by yourself."
+m "I know..."
+o "Now, go try on your dress and show me!"
+    menu:
+        "Okay! I'll be right back.":
+            m "Okay! Mom!"
+            hide melissa_sad
+            show melissa_normal at center
+            hide melissa_normal
+            show melissa_grad at left
+            m "Mooom!"
+            hide mom
+            show mom_happy at right
+            o "Oh, my little girl!"
+            o "You look precious."
+        "Go to sleep":
+            m "No, mom?"
+            m "I wanna sleep"
+            hide melissa_sad 
+            o "ok, baby i'll go"
+            m "..."
+            m "yes mom"
+            hide mom
+            hide melissa_sad 
 
-    # SCENE 10: bedroom
-    scene bedroom with fade
-    show melissa_normal at center
-    m "..."
-    show mom at left 
-    o "Hi baby..."
-    o "You tried on your dress?"
-    return
+# SCENE 10: graduation morning
+scene home1 with fade
+show mom_happy at center
+o "Sweetieeeee!"
+o "Wake up or you'll be late!"
+show dad at left
+d "Darling?"
+d "Where is my tie?"
+o "It's under that table!"
+hide dad with moveoutleft
+show melissa_grad at left with moveinleft
+m "MOM!"
+o "Oh, my little girl!"
+o "You look so precious!"
+show marshall_laugh at right
+b "Stop the cap, Mom."
+b "You look ugly."
+m "MARSHALL!"
+menu:
+    "Insult him back":
+        m "At least I'm graduating. What's your excuse?"
+        b "Wow. Someone woke up confident."
+        m "Someone has to."
+    "Ignore him":
+        m "I'm not wasting my graduation morning on you."
+        b "Whatever, graduate girl."
 
+hide melissa_grad
+hide mom_happy
+hide marshall_laugh
 
+# SCENE 11: start of the day
+scene hallway with fade
+show teacher at left
+t "Welcome, Melissa!"
+show melissa_grad at center with moveinright
+m "Thank you, Teacher!"
+t "Hello, Mrs. Cooper."
+show mom_happy at right with moveinright
+o "Hello, Mr. John!"
+t "You should join the other parents."
+o "Of course!"
+hide teacher
+menu:
+    "Stay with Mom for a little longer":
+        m "Mom, can I stay with you for a minute?"
+        o "Of course, baby."
+        o "It's your special day."
+        m "I'm a little nervous."
+        o "You've worked so hard to get here."
+        hide mom_happy
+    "Go find Sirea":
+        m "I'll go find Sirea!"
+        o "Go on, sweetheart. Enjoy your day."
+        m "I will!"
+        show sirea_grad at left with moveinleft
+        hide mom_happy
+        s "MELISSA!"
+        m "SIREA!"
+        s "Look at us! We look so smart and grownup!"
+        m "I know! It feels unreal."
+hide sirea_grad
+hide melissa_grad 
+
+# SCENE 12: fianl act
+scene grad with fade
+show teacher at left with moveinleft
+t "Melissa Ann Cooper!"
+show melissa_grad at center with moveinright
+m "..."
+t "Congratulations, Melissa!"
+t "You've officially graduated!"
+t "Would you like to thank anyone?"
+m "Oh, yes!"
+menu:
+    "Thank your parents":
+        m "First, my mom and dad."
+        m "Thank you for always believing in me, even when I didn't believe in myself."
+        m "And for putting up with me and Marshall every single day."
+        m "I love you both."
+
+    "Thank your friends":
+        m "I'd like to thank my friends, especially Sirea."
+        m "Thank you for making school a little less stressful and a lot more fun."
+        m "I don't think I would've made it through without you."
+
+    "Thank your teachers":
+        m "I'd like to thank my teachers."
+        m "Thank you for being patient with me and never giving up on me."
+        m "You helped me believe I could actually do this."
+
+t "Anything else?"
+t "Maybe something you would like to do in the future?"
+m "I don't know, what the future holds"
+m "But, I'll keep studying, not just for myself, but for every girl who deserves the chance to stand where I am today."
+stop music fadeout 2.0
+play sound "audio/clap.mp3"
+hide melissa_grad 
+hide teacher 
+scene grad2
+show mom_happy at left 
+show marshall_laugh at center 
+show dad_cry at right 
+show sirea_grad at truecenter 
+s "GOO MELISSA!!"
+stop music fadeout 2.0 
+hide mom_happy
+hide dad_cry 
+hide marshall_laugh 
+hide sirea_grad 
+"...."
+"MELISSA GRADUATES PRIMARY SCHOOL"
+"BUT CAN GIRL AROUND THE WORLD DO THE SAME?"
+menu:
+    "Live her fate":
+        jump to option_b
 
 
 # OPTION B
