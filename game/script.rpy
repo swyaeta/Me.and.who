@@ -1,10 +1,11 @@
-﻿# defining all the characters:
+﻿
+# DEFINING CHARACTERS
+# Both:
+define doc = Character("Nurse Eli")
+define A = Character("Angel")
 
-#both:
-define doc =Character("Docter")
-define A =Character("Angel")
 
-#option A:
+# Option A:
 define m = Character("Melissa")
 define b = Character("Marshall")
 define o = Character("Mom")
@@ -14,7 +15,7 @@ define t = Character("Teacher")
 define j = Character("Jack")
 
 
-#option B:
+# Option B:
 define M = Character("Me")
 define B = Character("Murad")
 define O = Character("Mâdar")
@@ -23,362 +24,446 @@ define K = Character("Khwahar")
 define T = Character("Ostad")
 define a = Character("Ahmad")
 
-# for indiviual sprites of option A
-#for melissa
-image melissa_baby="images/melissa_baby.png"
-image melissa_normal="images/melissa_normal.png"
-image melissa_excited="images/melissa_excited.png"
-image melissa_shocked="images/melissa_shocked.png"
-image melissa_sad="images/melissa_sad.png"
-image melissa_grad="images/melissa_grad.png"
-image melissa_shy="images/melissa_shy.png"
-
-# jack:
-image jack="images/jack.png"
-
-
-# for mom:
-image mom="images/mom.png"
-
-
-# for dad:
-image dad="images/dad.png"
-image dad_cry="images/dad_cry.png"
-
-# marshall:
-image marshall="images/marshall.png"
-image marshall_laugh="images/marshall_laugh.png"
-image marshall_baby="images/marshall_baby.png"
-
-#Teacher:
-image teacher="images/teacher.png"
-image teacher_angry="images/teacher_angry.png"
-
-# friend:
-image sirea="images/sirea.png"
-image sirea_grad="images/sirea_grad.png"
-image sirea_happy="images/sirea_happy.png"
-image sirea_sad ="images/sirea_sad.png"
-
-# doctor:
-image doctor ="images/doctor.png"
-
-# angel:
-image angel ="images/angel.png"
-
-#for indiviual sprites of opt B:
-#me
-image me_burkha="images/me_burkha.png"
-image me_normal="images/me_normal.png"
-image me_sad="images/me_sad.png"
-image me_shocked="images/me_shocked.png"
-image me_bride="images/me_bride.png"
-
-#murad:
-image murad_normal="images/murad.png"
-
-# Ahmad
-image ahmad="images/ahmad.png"
-image ahmad_sad="images/ahmad.png"
-
-#Mâdar:
-image madar="images/madar.png"
-image madar_burkha="images/madar_burkha.png"
-
-#Pedar:
-image pedar="images/pedar.png"
-image pedar_sad="images/pedar_sad.png"
-
-#Khwahar
-image khwahar="images/khwahar.png"
-
-#Ostad:
-image ostad="images/ostad.png"
-image ostad_angry="images/ostad_angry.png"
+# Melissa:
+image melissa_baby = "images/melissa_baby.png"
+image melissa_normal = "images/melissa_normal.png"
+image melissa_excited = "images/melissa_excited.png"
+image melissa_shocked = "images/melissa_shocked.png"
+image melissa_sad = "images/melissa_sad.png"
+image melissa_grad = "images/melissa_grad.png"
+image melissa_shy = "images/melissa_shy.png"
+image melissa_angry = "images/melissa_angry.png"
+# Jack:
+image jack = "images/jack.png"
+image jack_shy = "images/jack_shy.png"
+# Mom:
+image mom = "images/mom.png"
+# Dad:
+image dad = "images/dad.png"
+image dad_cry = "images/dad_cry.png"
+image dad_shocked = "images/dad_shocked.png"
+# Marshall:
+image marshall = "images/marshall.png"
+image marshall_laugh = "images/marshall_laugh.png"
+image marshall_baby = "images/marshall_baby.png"
+# Teacher:
+image teacher = "images/teacher.png"
+image teacher_angry = "images/teacher_angry.png"
+# Sirea:
+image sirea = "images/sirea.png"
+image sirea_grad = "images/sirea_grad.png"
+image sirea_happy = "images/sirea_happy.png"
+image sirea_sad = "images/sirea_sad.png"
+# Doctor:
+image doctor = "images/doctor.png"
+# Angel:
+image angel = "images/angel.png"
+# Me:
+image me_burkha = "images/me_burkha.png"
+image me_normal = "images/me_normal.png"
+image me_sad = "images/me_sad.png"
+image me_shocked = "images/me_shocked.png"
+image me_bride = "images/me_bride.png"
+# Murad:
+image murad_normal = "images/murad.png"
+# Ahmad:
+image ahmad = "images/ahmad.png"
+image ahmad_sad = "images/ahmad.png"
+# Mâdar:
+image madar = "images/madar.png"
+image madar_burkha = "images/madar_burkha.png"
+# Pedar:
+image pedar = "images/pedar.png"
+image pedar_sad = "images/pedar_sad.png"
+# Khwahar:
+image khwahar = "images/khwahar.png"
+# Ostad:
+image ostad = "images/ostad.png"
+image ostad_angry = "images/ostad_angry.png"
+# BACKGROUNDS
+image hospital = "images/hospital.png"
+image home1 = "images/home1.png"
+image home2 = "images/home2.png"
+image heaven = "images/heaven.png"
+image cafeteria = "images/cafeteria.png"
+image cafeteria1 = "images/cafeteria1.png"
+image cafeteria2 = "images/cafeteria2.png"
+image class1 = "images/class1.png"
+image class2 = "images/class2.png"
+image infirmary = "images/infirmary.png"
+image bedroom = "images/bedroom.png"
+image hallway = "images/hallway.png"
 
 
-# backgrounds:
-image hospital ="images/hospital.png"
-image home1 ="images/home1.png"
-image home2 ="images/home2.png"
-image heaven ="images/heaven.png"
-image cafeteria ="images/cafeteria.png"
-image cafeteria1 ="images/cafeteria1.png"
-image cafeteria2 ="images/cafeteria2.png"
-image class1 ="images/class1.png"
-image class2 ="images/class2.png"
-
-
-
-
-#scene 1:
+# Starting
 label start:
     play music "audio/birth.mp3" fadein 1.0
-
     scene hospital with fade
-    "It's 2021"
-    "Push harder! harder!"
-    show doctor at center:
-    doc "One push moree!!"
+    "2021."
+    "Come on, one more push!"
+    show doctor at center
+    doc "That's it! You're doing great!"
     hide doctor
     stop music fadeout 2.0
-
     play music "audio/heaven.mp3" fadein 1.0
     scene heaven with fade
-    show angel at center:
-    A "Click here, darling"
+    show angel at center
+    A "Well, well... It's time!!."
     hide angel
-    # game starts
     menu:
         "Option A":
-            jump a:
+            jump option_a
         "Option B":
-            jump b:
-    stop music fadeout 2.0  
-    scene hospital with fade
+            jump option_b
+
+
+# Option a:
+    stop music fadeout 2.0
     play music "audio/normal.mp3" fadein 1.0
-    label a:        
-            show doctor at center:
-            doc "It's a girl!!"
-            hide doctor
+    scene hospital with fade
+    show doctor at center
+    doc "It's a girl!"
+    hide doctor
+    show mom at center
+    o "Oh my goodness... Look at her!"
+    o "She has your eyes."
+    show dad_cry at left
+    d "And your smile."
+    d "She's beautiful."
+    hide dad_cry
+    show melissa_baby at center
+    m "Aghhh...!"
+    hide melissa_baby
 
-            show mom at center:
-            o "Omg! my beautiful girl :D"
-            o "She got your eyes and hair"
-            show dad_cry at left:
-            d "She is just as pretty as you"
-            hide dad_cry
-            show melissa_baby at center:
-            m "aghhh..!!!"
-            hide melissa_baby
+    # SCENE 2: Six days later
+    "Six days later..."
+    show dad at center
+    d "Have you thought of a name yet?"
+    show mom at right
+    o "Melissa."
+    d "Melissa..."
+    d "And Marshall. Melissa and Marshall."
+    show marshall_baby at left with moveinleft
+    b "Meligaa!"
+    o "I think he likes the name."
+    hide mom
+    hide dad
+    hide marshall_baby
 
-            #scene 2:
-            scene home1 with fade
-            "It's been 6 days!"
-            show dad at center
-            d "What should we name her?"
-            show mom at right
-            o "Melissa"
-            d "Melissa and Marshall"
-            show marshall_baby at with moveinleft
-            b " Meligaa"
-            hide mom
-            hide dad
-            hide marshall_baby
 
-            #scene 3:
-            scene home2 with fade
-            show marshall at center
-            b "Come fast or i'll go without you"
-            show melissa_angry with moveinright
-            m "I didn't ask you to wait for me!!"
-            show mom with moveinright
-            o"Don't forget your lunch kids!!"
-            b "ofc! mom"
-            hide melissa_angry
-            hide marshall
-            hide mom
+    # SCENE 3: Getting ready for school
+    scene home2 with fade
+    show marshall at center
+    b "Hurry up! I'm leaving without you."
+    show melissa_angry at right with moveinright
+    m "Then leave! Nobody asked you to wait."
+    show mom at left with moveinright
+    o "Marshall! Melissa! Your lunches!"
+    b "Got it, Mom!"
+    m "I already have mine!"
+    b "Then why are you still standing there?"
+    m "MARSHALL!"
+    hide melissa_angry
+    hide marshall
+    hide mom
 
-            #scene 4:
-            scene hallway with fade
-            show sirea  with moveinleft
-            s "So! how was your weekend?"
-            show melissa_normal at center 
-            m "Oh nthg! Marshall fried my brain all weekend"
-            m "He was talkin..."
-            s "Oh quick jack's here"
-            hide melissa_normal
-            show melissa_shy at center
-            m "does my hair look fine? and my dress?"
-            show jack with moveinright
-            j "Hello gurls!"
-            j "Hello Melissa :D"
-            hide sirea
-            show sirea_happy at left
-                menu:
-                    "Say a hi back!":
-                        m "hi jack! wassup"
-                        j "everything is fine! Have you submited your projects?"
-                        hide jack
-                        show jack_shy at right 
-                        j "well.."
-                        j "I have completed everything, you can dm me for help...melissa ann"
-                        hide jack_shy with moveinright
-                    "Go to class":
-                        j "bye melissa ann"    
-                        hide jack
 
-            hide melissa_shy
-            show melissa_excited                    
-            o"he knows my name!!"
-            s "And!! your middle name too!!! aghhhhhhh"
-            s "My sixth sense says that he likes you back, also considering the fact that he talked with you in a public space"
-            hide melissa_excited 
-            show melissa_shy at center
-            o"ohhh...stop!"
+    # SCENE 4: hallway
+    scene hallway with fade
+    show sirea at left with moveinleft
+    s "So, how was your weekend?"
+    show melissa_normal at center
+    m "Honestly? Marshall."
+    s "What about him?"
+    m "He spent the entire weekend annoying me."
+    m "I swear, one day I'm going to..."
+    s "Wait. Is that Jack?"
+    hide melissa_normal
+    show melissa_shy at center
+    m "What? Where?"
+    s "Right there. Don't turn around!"
+    m "I'm not turning around!"
+    m "Does my hair look okay?"
+    show jack at right with moveinright
+    j "Hey, Sirea!"
+    j "Hey, Melissa."
+    hide sirea
+    show sirea_happy at left
+    menu:
+        "Say hi back":
+            m "Hey! How's it going?"
+            j "Pretty good. Did you finish the project?"
+            m "Not yet..."
+            j "Oh. Well, I finished mine."
+            j "You can ask me if you need help, Melissa Ann."
+            hide jack
+            show jack_shy at right
+            j "Anyway, see you around."
+            hide jack_shy with moveoutright
+        "Go to class":
+            j "See you later, Melissa Ann."
+            hide jack
+    hide melissa_shy
+    show melissa_excited at center
+    m "He remembers my name!"
+    s "Melissa..."
+    m "What?"
+    s "Your MIDDLE name."
+    m "Oh my god, stop."
+    s "I'm just saying. That's suspicious."
+    m "You're making things up."
+    s "Am I?"
+    hide melissa_excited
+    show melissa_shy at center
+    m "Please shut up."
+    hide sirea_happy
+    hide melissa_shy
 
+
+    # SCENE 5: classroom
+    scene class1 with fade
+    show teacher at right with moveinright
+    t "Good morning, everyone!"
+    t "Just a reminder: tomorrow is the final day to submit your projects."
+    show melissa_shocked at left
+    m "Tomorrow?!"
+    m "I thought we had until next Monday!"
+    t "Melissa, I've reminded the class several times."
+    m "I know, I know..."
+    menu:
+        "Make an excuse":
+            hide melissa_shocked
+            show melissa_sad at left
+            m "I've been having some trouble finishing it."
+            m "Could I please have a little more time?"
+        "Apologize":
+            hide melissa_shocked
+            show melissa_sad at left
+            m "I completely forgot."
+            m "I'm sorry, teacher. I'll try to finish it."
+    hide teacher
+    hide melissa_sad
+    show teacher_angry at right
+    t "Alright. I'll give everyone until Friday."
+    t "But this is the final extension. Please don't waste it."
+    hide teacher_angry
+    scene class2 with fade
+    show sirea at center
+    s "You looked like you were about to faint."
+    show melissa_normal at right
+    m "I basically did."
+    s "Four more days, though."
+    m "Four beautiful, precious days."
+    s "And you're probably going to spend all four panicking."
+    m "LOL FS."
+    hide sirea
+    hide melissa_normal
+
+
+    # SCENE 6: future goals
+    scene class1 with fade
+    show teacher at center
+    t "Alright, everyone. Before we finish, I want to hear something from you."
+    t "What do you want to be when you grow up?"
+    "A doctor!"
+    "An engineer!"
+    "A football player!"
+    t "Okay, okay! One at a time."
+    t "Let's start with someone who has an answer ready."
+    menu:
+        "Go first":
+            show melissa_excited at left with moveinright
+            m "Me! Me!"
+            t "Alright, Melissa. What's your dream?"
+            $ dream = renpy.input("What do you want to be when you grow up?")
+            $ dream = dream.strip()
+            if dream == "":
+                $ dream = "something special"
+            m "I want to be a [dream]!"
+            t "Yes, that sounds nice."
+            t "And what would you like to do with it?"
+            $ help = renpy.input("How would you like to help other people?")
+            $ help = help.strip()
+            if help == "":
+                $ help = "make the world a better place"
+            m "I want to [help]!"
+            t "I hope you get the chance to do exactly that."
+            m "Thank you, teacher!"
+            hide melissa_excited
+        "Stay quiet":
+            show sirea_happy at left with moveinright
+            s "I want to be an engineer."
+            s "And maybe a dancer too."
+            t "Both? That's quite a combination!"
+            s "Why not?"
+            t "Fair enough. You can do anything if you keep working on it."
+            s "I will!"
             hide sirea_happy
-            hide melissa_shy
+    play sound "audio/bell.mp3"
+    t "Alright, that's enough for today. Remember, Friday is the final deadline!"
+    "Yes, teacher!"
 
-            #scene 5:
-            scene class1 with fade 
-            show teacher with moveinright 
-            t "Soo class!"
-            t"Tomorrow is the last date to submit your project work"
-            t "If you donot submit it tomorrow you won't graduate primary school..."
-            t " you will be stuck there in the 6th grade for a year"
-            show melissa_shocked at left 
-            m"Tomorrow, I thought it was next monday!"
-            t "Well, melissa you would have know if you paid more attention!"
-            menu:
-                "Make a excuse":
-                    hide melissa_shocked
-                    show melissa_sad at left 
-                    m "I was sick and I did't know the answers...."
-                    m "Can I please have a extra day?"
-                "Apologize":
-                    hide melissa_shocked
-                    show melissa_sad at left 
-                    m "Yes, i should have....."
-                    m "Sorry teacher"
-            hide teacher
+
+    # SCENE 7: cafeteria
+    scene cafeteria with fade
+    show sirea at right with moveinright
+    s "Ew. What even is this?"
+    show melissa_normal at left with moveinleft
+    m "Lunch."
+    s "Very funny."
+    m "Should've brought food from home."
+    m "Look! I brought a sandwich."
+    scene cafeteria1
+    pause 0.1
+    scene cafeteria2
+    pause 0.1
+    scene cafeteria1
+    pause 0.1
+    scene cafeteria
+    show sirea at right
+    show melissa_normal at left
+    m "I wish school was just eating and sleeping."
+    s "You'd get bored in two days."
+    m "No, I wouldn't."
+    s "You absolutely would."
+    m "Anyway, what's today's fun fact?"
+    hide sirea
+    show sirea_sad at right
+    s "Actually... it's not really a fun fact."
+    m "What happened?"
+    s "My sister was telling me about girls in Afghanistan."
+    m "Afghanistan?"
+    s "Yeah. Apparently, a lot of girls aren't allowed to continue school."
+    m "Wait. What do you mean, aren't allowed?"
+    s "They can go to primary school, but after that, things get really difficult."
+    m "Why would anyone stop them?"
+    s "The Taliban took control again in 2021. They started restricting girls' education."
+    hide melissa_normal
+    show melissa_shocked at left
+    m "2021?"
+    m "That's... our birth year."
+    s "I know."
+    m "So girls our age are growing up with this?"
+    s "Some of them, yeah."
+    m "But surely things have changed by now?"
+    s "I don't think so."
+    m "That's horrible..."
+    s "I know. I didn't really know what to say when my sister told me."
+    hide sirea_sad
+    show sirea at right
+    play sound "audio/bell.mp3"
+    s "Oh, we should go."
+    hide sirea with moveoutright
+    m "Wait, Sirea..."
+    hide melissa_shocked
+
+
+    # SCENE 8: infirmary
+    scene infirmary with fade
+    show doctor at left
+    show melissa_sad at right with moveinright
+    doc "Hey, Melissa."
+    m "Hi, Nurse Eli."
+    doc "You seem a little quiet today."
+    m "Do I?"
+    doc "A little. Everything okay?"
+    menu:
+        "Ask her about your dreams":
+            m "Can I ask you something?"
+            doc "Of course."
+            m "Do you think I could become a nurse one day?"
+            doc "Why wouldn't you be able to?"
+            m "I don't know..."
+            doc "Well, if it's something you want, you can work towards it."
+            m "Even if it seems difficult?"
+            doc "Especially then."
+            m "..."
+            doc "What's on your mind, Melissa?"
+            m "Nothing. Just thinking."
+            doc "Alright. Take a little break, okay?"
+            hide doctor
             hide melissa_sad
-            show teacher_angry at right         
-            t "Class!! I'm gonna give you guys a last chance......till this friday"
-            t "If not noone is graduating primary school"
-            hide teacher_angry
 
-            scene class2
-            show sirea at center 
-            s "That was close...I thought you're gonna get punished..."
-            show melissa_normal
-            m "aghhh!! thought the same but hey, atleast we get FOUR extra days!!"
-
-            hide sirea
-            hide melissa_normal
-
-            scene class1 with fade
-            show teacher at center
-            t "Since, noone expect sirea and jack submitted their project..why don't we share our future goals with your friends!"
-            "Yesss, teacher I was wanna be a doctor....Me engineer!"
-            t "why don't you go one by one?"
-            menu:
-                "Go first":
-                    show melissa_excited with moveinright
-                    $ dream = renpy.input("What do you want to be when you grow up?")
-                    $ dream = dream.strip()
-                    if dream == "":
-                    $ dream = "something special"
-                    m "When I grow up, I wanna be a [dream]!"
-                    t "Yess..Melissa..If you study hard you can become anything you dream of!💖"
-                    m "Thankyou teacher!"
-                    t "What would you like to do for other people?"
-
-                    $ help = renpy.input("How would you like to help other people?")
-                    $ help = help.strip()
- 
-                    if help == "":
-                    $ help = "make the world a better place"
-
-                    m "I would like to [help]!"
-                    t "That's a wonderful goal, Melissa! 💖"
-
-                    hide melissa_excited
-
-                "Stay quiet":
-                    show sirea_happy with moveinright 
-                    s "I wanna be a engineer and a dancer...!!!"
-                    t "Ofc, sirea.... If you study hard, you can become anything!!"
-                    s "Thankyou teacher!"
-                    hide sirea_happy
-
-            play music "audio/bell.mp3" fadein 1.0
-            stop music fadeout 2.0
-            t "Okay class! Boys and girls.....friday is the last day if you all want to graduate!!"
-            "Yes...teacher!!"
+        "Stay silent":
+            m "It's nothing."
+            doc "You sure?"
+            m "Yeah. Just tired, I guess."
+            doc "Alright. Take a moment to rest."
+            hide doctor
+            hide melissa_sad
 
 
-            # scene 5: the cafeteria
-            show cafeteria with fade
-            show sirea with moveinright 
-            s "Gross food!"
-            show melissa_normal with moveinleft 
-            m "That's why I say bring your food from home"
-            m "I got yummmy sandwhich"
-            scene cafeteria1
-                pause 0.2
-            scene cafeteria2
-                pause 0.2   
-            scene cafeteria1
-                pause 0.2    
-            scene cafeteria
-            m "Why do we even have to come to school! "
-            m "Wish i could eat and sleep on the couch all day"
-            s "Atleast.. we can dream...."
-            m "What?"
-            hide melissa_normal
-            show melissa_excited at left 
-            m "Whats your new fact?"
-            hide sirea
-            show sirea_sad
-            s "Do you know that while we're dreaming about our independent future"
-            s "Woman in Afghanistan aren't allowed to study after the sixth grade soo while we graduate..education stops for them after primary school."
-            hide melissa_excited 
-            show melissa_normal at left 
-            m "why? what? "
-            m "How will they go to highschool or universities then?"
-            s "They don't!"
-            m "Bruh.. when? are you telling the history or something?"
-            s "No!, infact this started on your birth year...2021"
-            hide melissa_normal
-            show melissa_shocked at left 
-            m "What????"
-            s "yes, it still happens today"
-            hide sirea_sad
-            show sirea at right 
-            play music "audio/bell.mp3" fadein 1.0
-            stop music fadeout 2.0
-            s "Oh, see you soon " 
-            hide sirea with moveinright 
-            m "But sire.." 
-            hide melissa_shocked 
+    # SCENE 9: back home
+    scene home1 with fade
+    show dad at left
+    d "There's my princess."
+    show marshall at center
+    b "Dad, I'm not your princess."
+    d "You're my princess too."
+    show melissa_sad at right with moveinright
+    d "Hey, Melissa."
+    d "Long day?"
+    hide marshall
+    show marshall_laugh at center
+    m "You look like you got stung by a bee."
+    hide melissa_sad
+    show melissa_angry at right
+    m "Marshall!"
+    b "What? You do!"
+    d "Alright, you two."
+    d "Melissa, you've been awfully quiet."
+    b "She's always quiet when she's planning to annoy me."
+    m "I can hear you!"
+    d "Seriously, though. Is something bothering you?"
+    hide marshall_laugh
+    menu:
+        "Tell him about the girls":
+            hide melissa_angry
+            show melissa_sad at right
+            m "Daddy?"
+            d "Hmm?"
+            m "Can I ask you something?"
+            d "Of course."
+            m "Is it true that some girls aren't allowed to go to school?"
+            d "What? Of course girls can go to school."
+            m "Not everywhere."
+            d "What do you mean?"
+            m "I heard about girls in Afghanistan."
+            m "They can go to school when they're little, but then they're not allowed to continue."
+            hide dad
+            show dad_shocked at left
+            d "That's... really terrible."
+            m "But why?"
+            d "I don't know, sweetheart."
+            m "They want to study too, don't they?"
+            d "I'm sure they do."
+            m "Then why does nobody let them?"
+            d "..."
+            m "Never mind."
+            m "I'm going to my room."
+            hide melissa_sad
 
-            #scene 6 : The confusion    
-            show infirmary with fade 
-            show doctor at left 
-            show melissa_sad with moveinright 
-            doc "Hi, melissa"
-            m "Helloo nurse eli"
-            doc "Everything fine sweetheart..."
-            doc "You seem so off"
-            m "......."
-            m "Can i be a nurse oneday?"
-            m "Ofc baby! you can do anything and be anything you want"
-            
-        
+        "Go to your room":
+            m "I'm just tired, Dad."
+            d "Alright. Get some rest."
+            m "Goodnight."
+            hide melissa_angry
 
 
-
-            
+    # SCENE 10: bedroom
+    scene bedroom with fade
+    show melissa_normal at center
+    m "..."
+    show mom at left 
+    o "Hi baby..."
+    o "You tried on your dress?"
+    return
 
 
 
 
-
-
-
-
-            
-
-
-
-
-
-
-
-
-
-
-
-
-
+# OPTION B
+label option_b:
+    scene heaven with fade
+    "Option B is coming soon..."
+    return
