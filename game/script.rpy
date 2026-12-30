@@ -15,6 +15,7 @@ define j = Character("Jack")
 
 # option b:
 define M = Character("Me")
+define S =Character("Dost")
 define B = Character("Murad")
 define O = Character("Mâdar")
 define D = Character("Pedar")
@@ -74,6 +75,7 @@ image me_sad = "images/me_sad.png"
 image me_shocked = "images/me_shocked.png"
 image me_bride = "images/me_bride.png"
 image me_angry ="images/me_angry.png"
+image me_happy ="images/me_happy.png"
 
 # murad:
 image murad_normal = "images/murad.png"
@@ -81,7 +83,7 @@ image murad_laugh ="images/murad_laugh.png"
 
 # ahmad:
 image ahmad = "images/ahmad.png"
-image ahmad_sad = "images/ahmad.png"
+image ahmad_shy = "images/ahmad_shy.png"
 
 # mâdar:
 image madar = "images/madar.png"
@@ -89,6 +91,10 @@ image madar_burkha = "images/madar_burkha.png"
 image madar_happy = "images/madar_happy.png"
 image madar_sad="images/madar_sad.png"
 image madar_shocked="images/madar_shocked.png"
+
+#dost
+image soraya ="images/dost.png"
+image soraya_happy="images/dost_happy.png"
 
 # pedar:
 image pedar = "images/pedar.png"
@@ -957,9 +963,9 @@ label option_b:
     "I hope you could mail your resination letter soon"
     hide madar
     show madar_shocked at left 
-    M "Hello??"
-    M "Hello?? tasam?"
-    M "Alexa call the number again"
+    O "Hello??"
+    O "Hello?? tasam?"
+    O "Alexa call the number again"
     "Calling tasam"
     play sound "audio/ring.mp3"
     $ renpy.pause(2.0)
@@ -981,25 +987,109 @@ label option_b:
     menu:
         "Roast him back":
             M "Better than to be ugly like you"
-        "Donot ruin your morning" :
+        "Don't ruin your morning" :
             M "whatever..."  
     show murad_laugh at left        
     B "Oh crybaby is angry"   
     hide me_normal
     show me_angry at right       
     M "Maaa"
-    "Kids, don't forgot your lunch"
-    B "I'll take both cuz she needs to loose some weight"
-    "Murad?"
+    O "Kids, don't forget your lunch"
+    B "I'll take both cuz she needs to lose some weight"
+    K "Murad?"
     hide murad_laugh
     show murad_normal at right 
-    B "yes,khwahar"
-    "I want to go to the market"
-    "Can you come home early?"
-    B "I have football pratice today"
-    "Dokhtaram, thats ok"
-    "Pedar will come home today"
-    "Oh ok Mâdar" 
+    B "Yes,khwahar"
+    K"Could you take me to the market?"
+    K"Can you come home early?"
+    B "I have football practice today"
+    O"Dokhtaram, thats ok"
+    O "Pedar will come home today"
+    K "Oh ok Mâdar" 
+
+#scene 4 :hallway
+show hallway with fade 
+show dost at left 
+S "How was your weekend?"
+show me_normal at center 
+M "nthg, couldn't go anywhere"
+M "Pedar wasn't home and murad has his stupid football"
+hide dost
+show dost_happy at left
+S "Ahmad is here!!"
+hide me_normal
+show me_shy at center
+M "IS my hair fine?"
+M "My dress?"
+S "He's coming here!!"
+show ahmad at right
+a "hello girls"
+S "hi"
+menu:
+    "Say a hi":
+        M "Hi ahmad"
+        hide ahmad 
+        show ahmad_shy at right 
+        a "you.."
+        M "me?"
+        a "I have something for you.."
+        S "For her?"
+        a "yes!"
+        a "I thought you'd like some books?"
+        hide me_shy
+        show me_happy at center
+        M "Books for me?"
+        a "..."
+        a "yes please take them"
+        a "I'm late for english byeee"
+        hide ahmad_shy
+        M "wait!thanky..."
+
+    "Stay slient":
+        M ".."
+        show me_normal
+        hide ahmad
+        show ahmad_shy at right 
+        a "I.."
+        a "Have something"
+        M "Huh? What?"
+        a "books..."
+        a " I mean, I got you books.."
+        a "I thought you'd like them"
+        hide me_normal 
+        show me_happy at center
+        M "Books for me?"
+        a "yess, i mean"
+        a "byeei, i'm late to my class"
+        hide ahmad 
+        M "wait! thanky..."
+S "Books for you..aghhhhh" 
+hide me_happy
+show me_shy at right 
+M "I meann"
+M "Maybe a goodbye gift?"
+S "Or not?"
+hide me_shy
+hide dost_happy 
+
+#scene 6:class
+scene class1 with fade 
+show ostwad at right 
+T "Morning children"
+T "Has everyone brought their homework?"
+T "I'm not gonna mark it after tomorrow"
+show me_normal at left 
+M "Teacher! "
+M " I have done it"
+
+
+        
+
+
+
+
+
+
 
     
     
