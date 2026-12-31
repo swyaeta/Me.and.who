@@ -93,8 +93,9 @@ image madar_sad="images/madar_sad.png"
 image madar_shocked="images/madar_shocked.png"
 
 #dost
-image soraya ="images/dost.png"
-image soraya_happy="images/dost_happy.png"
+image dost ="images/dost.png"
+image dost_happy="images/dost_happy.png"
+image dost_shocked="images/dost_shocked.png"
 
 # pedar:
 image pedar = "images/pedar.png"
@@ -108,6 +109,7 @@ image khwahar_cry ="images/khwahar_cry.png"
 # ostad:
 image ostad = "images/ostad.png"
 image ostad_angry = "images/ostad_angry.png"
+image ostad_awkard="images/ostad_awkard.png"
 
 # backgrounds:
 image hospital = "images/hospital.png"
@@ -1074,13 +1076,92 @@ hide dost_happy
 
 #scene 6:class
 scene class1 with fade 
-show ostwad at right 
+show ostad at right 
 T "Morning children"
 T "Has everyone brought their homework?"
-T "I'm not gonna mark it after tomorrow"
+T "I'm not going to grade it tomorrow"
 show me_normal at left 
 M "Teacher! "
-M " I have done it"
+M " I have done it...Could you grade at it?"
+"Class:But we haven't"
+hide me_normal
+show ostad_angry at center 
+T "So only she is the only who has done the homework?"
+hide me_normal
+show me_happy at left
+hide ostad_angry
+show ostad at center
+T "Could you show the class the homework?"
+menu:
+    "Teach the class":
+        hide ostad
+        show me_normal at center
+        M "Ok teacher"
+        M "Here, \(x\) is an unknown number. We need to find what number we add to 12 to get 25...."
+        hide me_normal
+        scene class1 with fade 
+        show ostad at center
+        show me_normal at left 
+        T "Great job"
+        T "Who taught this? This is not how I usually solve the questions"
+        T "My madar did.."
+        hide ostad 
+        hide me_normal 
+
+    "No":
+        M "Sorry, teacher..."
+        M "My mom taught it so, I can't explain it properly "
+        T "Thats fine, take you seat"    
+        hide me_normal 
+hide ostad
+show ostad at center        
+hide me_happy 
+T "Class, I'll won't be coming tomorrow"
+T "You can get your homework graded by Teacher Farid"
+show dost_happy with moveinleft 
+S "Where are you going sir?"
+T "I.."
+hide ostad
+show ostad_awkard at center 
+T "I'm going to my sister's graduation"
+S "oh!"
+S "Is graduation earlier in her school?"
+T"..."
+T "She is graduating.."
+T "University"
+"Class: AGhhh!!"
+"Class:What is a university?"
+hide dost_happy 
+show ostad_awkard at center
+T "University is a place where you study after highschool and become something"
+hide ostad_awkard
+scene class2 
+show dost_shocked at left 
+show me_shocked at right 
+M "Isn't your sister a girl?"
+T "Ofc she is"
+M "Is she a teacher?"
+T "No! she is graduating in aerospace engineering"
+T "She will be a engineer"
+"Class:aghhhh!!"
+S "But how?"
+T "She lives in USA"
+show ahmad at center 
+a "So girls can..."
+a "Be engineers?"
+hide ahmad
+hide me_shocked
+hide dost_shocked 
+scene class1 
+show ostad_awkard 
+T "Woman in foreign countries can study.."
+"Class:OooOoooo"
+play sound "audio/ring.mp3"
+$ renpy.pause(2.0)
+stop sound 
+
+
+
 
 
         
