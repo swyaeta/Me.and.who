@@ -23,6 +23,7 @@ define K = Character("Khwahar")
 define T = Character("Ostad")
 define a = Character("Ahmad")
 
+
 # melissa:
 image melissa_baby = "images/melissa_baby.png"
 image melissa_normal = "images/melissa_normal.png"
@@ -69,7 +70,7 @@ image doctor = "images/doctor.png"
 image angel = "images/angel.png"
 
 # me:
-image me_burkha = "images/me_burkha.png"
+image me_burkha = "images/me_burkha.png" 
 image me_normal = "images/me_normal.png"
 image me_sad = "images/me_sad.png"
 image me_shocked = "images/me_shocked.png"
@@ -108,6 +109,9 @@ image khwahar_bride = "images/khwahar_bride.png"
 image khwahar_sad = "images/khwahar_sad.png"
 image khwahar_cry = "images/khwahar_cry.png"
 image khwahar_cry2 = "images/khwahar_cry2.png"
+image khwahar_sad = "images/khwahar2_sad.png"
+image khwahar_cry = "images/khwahar2_cry.png"
+
 
 # ostad:
 image ostad = "images/ostad.png"
@@ -1401,7 +1405,7 @@ label scene_9:
             D "We'll talk when your sister comes."
 
     hide me_normal
-    show khwahar_sad at right
+    show khwahar2_sad at right
     K "You called me, Pedar?"
     D "Come sit down."
     D "I met your uncle yesterday."
@@ -1440,7 +1444,7 @@ label scene_9:
     # scene 10: Truth
     scene bedroom with fade
     show me_sad at right
-    show khwahar_cry at left
+    show khwahar2_cry at left
     M "Do you know Farid well?"
     K "Not really."
     K "I've only seen him when our families visit."
@@ -1462,8 +1466,8 @@ label scene_9:
             K "I wish I knew what to do."
 
     M "What do you want?"
-    hide khwahar_cry
-    show khwahar_sad at left
+    hide khwahar2_cry
+    show khwahar2_sad at left
     K "I just wish they would ask me first."
     "Neither of us said anything for a while."
     M "I'm here, Khwahar."
@@ -1548,7 +1552,7 @@ label scene_9:
     "She had no answer for me."
     "And for the first time, I didn't have one either."
     scene black with fade
-    hide khwahar_sad
+    hide khwahar2_sad
     hide me_cry
 
 
