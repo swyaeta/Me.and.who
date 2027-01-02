@@ -1,4 +1,4 @@
-# me and who
+## Me and who?
 
 me and who is a choice-based visual novel made with Ren'Py, about two girls, fate and geographical luck. You decide for them, make their daily choices and live their lives.
 
