@@ -19,7 +19,7 @@ Melissa grows up somewhere open. She has family, friends and education. Her days
 "Me" is a girl in Afghanistan. She doesn't have a name in the game. She faces restrictions, and things that are ordinary for someone else can be out of reach for her. 
 
 She didn't do anything to deserve it. She's just unlucky in where she was born, and that's the hardest part.
-
+Neither does any woman they are refered as "madar" "khwahar" "dost" their roles
 ## You live their lives
 
 You're not only reading about these girls. You decide what they do. You pick the daily life options, click through their days and see where your choices take you.
@@ -58,4 +58,6 @@ I made all the assets for this game myself expect the bg...
 
 If you finish the game and think about the choices you get to make every day, even the boring ones, then it did what I wanted it to do.
 
+This is not made to hurt anyone's feelings or to represent hate to anyone or any community is made according to the current news and data.
+This is made to compare the luck and fate of similar people with similar dreams.
 Thanks for playing me and who!!
