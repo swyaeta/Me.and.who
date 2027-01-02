@@ -5,7 +5,7 @@
 define doc = Character("Nurse Eli", color="#7ED6C8")
 define A   = Character("Angel",     color="#FFE082")
 
-# Option A 
+# Option A
 define m = Character("Melissa",  color="#FFB870")
 define b = Character("Marshall", color="#7FC8F8")
 define o = Character("Mom",      color="#F4A6B8")
@@ -14,7 +14,7 @@ define s = Character("Sirea",    color="#C8A8F8")
 define t = Character("Teacher",  color="#9EC5FE")
 define j = Character("Jack",     color="#FFD28A")
 
-# Option B 
+# Option B
 define M = Character("Me",      color="#FFC085")
 define S = Character("Dost",    color="#D4A5F8")
 define B = Character("Murad",   color="#7AB8F5")
@@ -24,10 +24,7 @@ define K = Character("Khwahar", color="#F5B7C5")
 define T = Character("Ostad",   color="#A8C4E0")
 define a = Character("Ahmad",   color="#F7D188")
 
-
-
-
-# Melissa 
+# Melissa
 image melissa_baby    = vn_sprite("images/melissa_baby.png",    1.65, crop=(0, 0, 286, 410))
 image melissa_normal  = vn_sprite("images/melissa_normal.png",  2.25, crop=(0, 0, 305, 386))
 image melissa_excited = vn_sprite("images/melissa_excited.png", 2.25, crop=(0, 0, 228, 364))
@@ -37,77 +34,76 @@ image melissa_grad    = vn_sprite("images/melissa_grad.png",    2.25, crop=(0, 0
 image melissa_shy     = vn_sprite("images/melissa_shy.png",     2.25)
 image melissa_angry   = vn_sprite("images/melissa_angry.png",   2.25)
 
-# Jack 
+# Jack
 image jack     = vn_sprite("images/jack.png",     2.25)
 image jack_shy = vn_sprite("images/jack_shy.png", 2.25)
 
-# Mom 
+# Mom
 image mom       = vn_sprite("images/mom.png",       2.40, crop=(0, 0, 221, 328))
 image mom_sad   = vn_sprite("images/mom_sad.png",   2.40)
 image mom_happy = vn_sprite("images/mom_happy.png", 2.40)
 
-# Dad 
+# Dad
 image dad         = vn_sprite("images/dad.png",         2.85)
 image dad_cry     = vn_sprite("images/dad_cry.png",     2.85)
 image dad_shocked = vn_sprite("images/dad_shocked.png", 2.85)
 
-# Marshall 
-image marshall       = vn_sprite("images/marshall.png",       2.24, crop=(0, 0, 355, 386))
-image marshall_laugh = vn_sprite("images/marshall_laugh.png", 2.24)
+# Marshall
+image marshall       = vn_sprite("images/marshall.png",       2.36, crop=(0, 0, 355, 386))
+image marshall_laugh = vn_sprite("images/marshall_laugh.png", 2.36)
 image marshall_baby  = vn_sprite("images/marshall_baby.png",  1.65)
 
-# Teacher 
+# Teacher
 image teacher       = vn_sprite("images/teacher.png",       2.85, crop=(0, 0, 336, 386))
 image teacher_angry = vn_sprite("images/teacher_angry.png", 2.85)
 
-# Sirea 
+# Sirea
 image sirea       = vn_sprite("images/sirea.png",       2.25)
 image sirea_grad  = vn_sprite("images/sirea_grad.png",  2.25, crop=(0, 0, 285, 388))
 image sirea_happy = vn_sprite("images/sirea_happy.png", 2.25)
 image sirea_sad   = vn_sprite("images/sirea_sad.png",   2.25)
 
-# Nurse Eli 
+# Nurse Eli
 image doctor = vn_sprite("images/doctor.png", 2.08, crop=(0, 0, 395, 458))
 
-# Angel 
+# Angel
 image angel = vn_sprite("images/angel.png", 2.50, crop=(125, 0, 218, 382))
 
-# Me 
+# Me
 image me_burkha  = vn_sprite("images/me_burkha.png",  2.25, crop=(0, 0, 346, 386))
 image me_normal  = vn_sprite("images/me_normal.png",  2.25, crop=(0, 0, 356, 386))
 image me_sad     = vn_sprite("images/me_sad.png",     2.25)
 image me_shocked = vn_sprite("images/me_shocked.png", 2.25, crop=(0, 0, 323, 386))
-image me_angry   = vn_sprite("images/me_angry.png",   2.25)
+image me_angry   = vn_sprite("images/me_angry.png",   2.65)
 image me_happy   = vn_sprite("images/me_happy.png",   2.25)
 image me_shy     = vn_sprite("images/me_shy.png",     2.25)
 image me_cry     = vn_sprite("images/me_cry.png",     2.25, crop=(0, 0, 316, 386))
 
-# Murad 
-image murad_normal = vn_sprite("images/murad.png",       2.18, crop=(0, 0, 316, 390))
-image murad_laugh  = vn_sprite("images/murad_laugh.png", 2.18)
+# Murad
+image murad_normal = vn_sprite("images/murad_normal.png", 2.18, crop=(0, 0, 316, 390))
+image murad_laugh  = vn_sprite("images/murad_laugh.png",  2.18)
 
-# Ahmad 
+# Ahmad
 image ahmad     = vn_sprite("images/ahmad.png",     2.25)
 image ahmad_shy = vn_sprite("images/ahmad_shy.png", 2.25)
 
-# Mâdar 
-image madar         = vn_sprite("images/madar.png",         2.76)
-image madar_burkha  = vn_sprite("images/madar_burkha.png",  2.76)
-image madar_happy   = vn_sprite("images/madar_happy.png",   2.76)
-image madar_sad     = vn_sprite("images/madar_sad.png",     2.76)
-image madar_shocked = vn_sprite("images/madar_shocked.png", 2.76)
-image madar_normal  = vn_sprite("images/madar_normal.png",  2.76)
+# Mâdar
+image madar_normal  = vn_sprite("images/madar_normal.png",  3.60)
+image madar_burkha  = vn_sprite("images/madar_burkha.png",  3.60)
+image madar_happy   = vn_sprite("images/madar_happy.png",   3.60)
+image madar_sad     = vn_sprite("images/madar_sad.png",     3.60)
+image madar_shocked = vn_sprite("images/madar_shocked.png", 3.60)
 
-# Dost 
-image dost         = vn_sprite("images/dost.png",         3.45)
-image dost_happy   = vn_sprite("images/dost_happy.png",   3.45, crop=(0, 0, 251, 284))
-image dost_shocked = vn_sprite("images/dost_shocked.png", 3.45)
+# Dost
+image dost         = vn_sprite("images/dost.png",         3.25)
+image dost_happy   = vn_sprite("images/dost_happy.png",   3.25, crop=(0, 0, 251, 284))
+image dost_shocked = vn_sprite("images/dost_shocked.png", 3.25)
 
-# Pedar (Adult tier)
-image pedar     = vn_sprite("images/pedar.png",     2.68)
-image pedar_sad = vn_sprite("images/pedar_sad.png", 2.68, crop=(0, 0, 294, 390))
+# Pedar
+image pedar     = vn_sprite("images/pedar.png",     2.85)
+image pedar_sad = vn_sprite("images/pedar_sad.png", 2.85, crop=(0, 0, 294, 390))
 
-# Khwahar 
+# Khwahar
 image khwahar_bride = vn_sprite("images/khwahar_bride.png", 2.48, crop=(0, 0, 289, 394))
 image khwahar_sad   = vn_sprite("images/khwahar_sad.png",   2.40)
 image khwahar_cry   = vn_sprite("images/khwahar_cry.png",   2.40)
@@ -115,7 +111,7 @@ image khwahar_cry2  = vn_sprite("images/khwahar_cry2.png",  2.40)
 image khwahar2_sad  = vn_sprite("images/khwahar2_sad.png",  2.40)
 image khwahar2_cry  = vn_sprite("images/khwahar2_cry.png",  2.40)
 
-# Ostad 
+# Ostad
 image ostad        = vn_sprite("images/ostad.png",        2.72, crop=(0, 0, 341, 390))
 image ostad_angry  = vn_sprite("images/ostad_angry.png",  2.72)
 image ostad_awkard = vn_sprite("images/ostad_awkard.png", 2.72)
@@ -908,14 +904,14 @@ label b:
     doc "A Shahzadi has taken birth!"
     hide doctor with dissolve
 
-    show madar at stage_right with dissolve
+    show madar_normal at stage_right with dissolve
     O "My beautiful girl"
     show pedar_sad at enter_from_left(0.22)
     D "My daughter"
     O "She has your eyes and hair"
     D "She is so beautiful"
     hide pedar_sad with dissolve
-    hide madar with dissolve
+    hide madar_normal with dissolve
 
     show melissa_baby at stage_center with dissolve
     M "AGHH!!!"
@@ -929,14 +925,14 @@ label b:
     O "My princess"
     show khwahar_sad at enter_from_right(0.82)
     hide madar_happy
-    show madar at stage_left with dissolve
+    show madar_normal at stage_left with dissolve
     O "What happened jan?"
     K "Mâdar"
     hide khwahar_sad
     show khwahar_cry at stage_right with dissolve
     K "Mâdar..."
     K "....."
-    hide madar
+    hide madar_normal
     show madar_sad at stage_left with dissolve
     O "Azizam"
     O "Anything you wanna say?"
@@ -976,7 +972,7 @@ label b:
     O "Who said that?"
     O "Girls can do anything"
     hide madar_shocked
-    show madar at stage_left with dissolve
+    show madar_normal at stage_left with dissolve
     O "Mâdar is also a professor"
     O "Don't cry jan"
     O "I'll call your teacher"
@@ -996,7 +992,7 @@ label b:
     "I know you are in a matrinity leave"
     "...."
     "I hope you could mail your resination letter soon"
-    hide madar
+    hide madar_normal
     show madar_shocked at stage_left with dissolve
     O "Hello??"
     O "Hello?? tasam?"

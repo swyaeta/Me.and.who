@@ -1,85 +1,86 @@
 init -1 python:
-    ADULT_HEIGHT = 640
-    TEEN_HEIGHT = 560
-    CHILD_HEIGHT = 500
-    BABY_HEIGHT = 340
-
-    ADULT_NAMES = {
-        "mom",
-        "dad",
-        "madar",
-        "pedar",
-        "teacher",
-        "ostad",
-        "khwahar2",
-        "angel",
-        "doctor",
+    CHAR_ZOOMS = {
+        "melissa_baby": 1.65,
+        "marshall_baby": 1.65,
+        "melissa": 2.25,
+        "marshall": 2.36,
+        "sirea": 2.25,
+        "jack": 2.25,
+        "me": 2.25,
+        "me_angry": 2.85,
+        "murad": 2.18,
+        "ahmad": 2.25,
+        "dost": 3.25,
+        "khwahar": 2.40,
+        "khwahar2": 2.40,
+        "khwahar_bride": 2.48,
+        "mom": 2.40,
+        "dad": 2.85,
+        "dad_cry": 2.85,
+        "dad_shocked": 2.85,
+        "madar": 3.60,
+        "madar_normal": 3.60,
+        "madar_happy": 3.60,
+        "madar_sad": 3.60,
+        "madar_shocked": 3.60,
+        "madar_burkha": 3.60,
+        "pedar": 2.85,
+        "pedar_sad": 2.85,
+        "teacher": 2.85,
+        "ostad": 2.72,
+        "doctor": 2.08,
+        "angel": 2.50,
     }
 
-    def _is_adult_sprite(path):
-        base = path.lower().rsplit("/", 1)[-1].rsplit(".", 1)[0]
-        if base == "khwahar2" or base.startswith("khwahar2_"):
-            return True
-        for name in ADULT_NAMES:
-            if name == "khwahar2":
-                continue
-            if base == name or base.startswith(name + "_"):
-                return True
-        return False
+    CHAR_YOFFSETS = {
+        "melissa_baby": 0,
+        "marshall_baby": 0,
+        "melissa": 0,
+        "marshall": 0,
+        "sirea": 0,
+        "jack": 0,
+        "me": 0,
+        "me_angry": 0,
+        "murad": 0,
+        "ahmad": 0,
+        "dost": 0,
+        "khwahar": 0,
+        "khwahar2": 0,
+        "khwahar_bride": 0,
+        "mom": 0,
+        "dad": 40,
+        "dad_cry": 40,
+        "dad_shocked": 40,
+        "madar": 24,
+        "madar_normal": 24,
+        "madar_happy": 24,
+        "madar_sad": 24,
+        "madar_shocked": 24,
+        "madar_burkha": 24,
+        "pedar": 36,
+        "pedar_sad": 36,
+        "teacher": 20,
+        "ostad": 20,
+        "doctor": 0,
+        "angel": 0,
+    }
 
-    def _target_height_for(path):
-        low = path.lower()
-        if "baby" in low:
-            return BABY_HEIGHT
-        if _is_adult_sprite(path):
-            return ADULT_HEIGHT
-        if "khwahar" in low:
-            return TEEN_HEIGHT
-        return CHILD_HEIGHT
+    def _lookup_char_value(mapping, path, default):
+        base = path.lower().rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        if base in mapping:
+            return mapping[base]
+        prefix = base.split("_", 1)[0]
+        if prefix in mapping:
+            return mapping[prefix]
+        return default
 
     def vn_sprite(path, zoom=1.0, crop=None):
-        target_h = _target_height_for(path)
-        low = path.lower()
-        dad_boost = 1.22 if ("dad" in low or "pedar" in low) else 1.0
-
-        if not renpy.loadable(path):
-            d = Transform(path)
-            if crop is not None:
-                d = Transform(d, crop=crop)
-            return Transform(d, zoom=zoom * dad_boost)
-
-        try:
-            surf = renpy.display.im.load_surface(path)
-            w, h = surf.get_size()
-
-            if crop is not None:
-                x0, y0, cw, ch = crop
-                x0 = max(0, min(x0, w))
-                y0 = max(0, min(y0, h))
-                cw = max(1, min(cw, w - x0))
-                ch = max(1, min(ch, h - y0))
-                sub = surf.subsurface((x0, y0, cw, ch))
-                try:
-                    rect = sub.get_bounding_rect(15)
-                except TypeError:
-                    rect = sub.get_bounding_rect()
-                ref_h = rect.h if rect.h > 0 else ch
-                base_scale = (float(target_h) / float(ref_h)) * dad_boost
-                cropped = Transform(path, crop=(x0, y0, cw, ch))
-                return Transform(cropped, zoom=base_scale)
-
-            try:
-                rect = surf.get_bounding_rect(15)
-            except TypeError:
-                rect = surf.get_bounding_rect()
-            ref_h = rect.h if rect.h > 0 else h
-            base_scale = (float(target_h) / float(ref_h)) * dad_boost
-            return Transform(path, zoom=base_scale)
-        except Exception:
-            d = Transform(path)
-            if crop is not None:
-                d = Transform(d, crop=crop)
-            return Transform(d, zoom=zoom * dad_boost)
+        final_zoom = _lookup_char_value(CHAR_ZOOMS, path, zoom)
+        y_off = _lookup_char_value(CHAR_YOFFSETS, path, 0)
+        d = path
+        if crop is not None:
+            d = Transform(d, crop=crop)
+        return Transform(d, zoom=final_zoom, yoffset=y_off)
 
     def vn_bg(path):
         return Transform(path, xysize=(1920, 1080), fit="cover")
