@@ -45,7 +45,7 @@ image mom_happy = vn_sprite("images/mom_happy.png", 2.40)
 
 # Dad
 image dad         = vn_sprite("images/dad.png",         2.85)
-image dad_cry     = vn_sprite("images/dad_cry.png",     2.85)
+image dad_cry     = vn_sprite("images/dad_cry.png",     2.99)
 image dad_shocked = vn_sprite("images/dad_shocked.png", 2.85)
 
 # Marshall
@@ -72,49 +72,48 @@ image angel = vn_sprite("images/angel.png", 2.50, crop=(125, 0, 218, 382))
 # Me
 image me_burkha  = vn_sprite("images/me_burkha.png",  2.25, crop=(0, 0, 346, 386))
 image me_normal  = vn_sprite("images/me_normal.png",  2.25, crop=(0, 0, 356, 386))
-image me_sad     = vn_sprite("images/me_sad.png",     2.25)
+image me_sad     = vn_sprite("images/me_sad.png",     2.65)
 image me_shocked = vn_sprite("images/me_shocked.png", 2.25, crop=(0, 0, 323, 386))
 image me_angry   = vn_sprite("images/me_angry.png",   2.65)
-image me_happy   = vn_sprite("images/me_happy.png",   2.25)
-image me_shy     = vn_sprite("images/me_shy.png",     2.25)
-image me_cry     = vn_sprite("images/me_cry.png",     2.25, crop=(0, 0, 316, 386))
+image me_happy   = vn_sprite("images/me_happy.png",   2.75)
+image me_shy     = vn_sprite("images/me_shy.png",     2.65)
+image me_cry     = vn_sprite("images/me_cry.png",     2.65, crop=(0, 0, 316, 386))
 
 # Murad
 image murad_normal = vn_sprite("images/murad_normal.png", 2.18, crop=(0, 0, 316, 390))
-image murad_laugh  = vn_sprite("images/murad_laugh.png",  2.18)
 
 # Ahmad
-image ahmad     = vn_sprite("images/ahmad.png",     2.25)
-image ahmad_shy = vn_sprite("images/ahmad_shy.png", 2.25)
+image ahmad     = vn_sprite("images/ahmad.png",     2.90)
+image ahmad_shy = vn_sprite("images/ahmad_shy.png", 2.90)
 
 # Mâdar
-image madar_normal  = vn_sprite("images/madar_normal.png",  3.60)
-image madar_burkha  = vn_sprite("images/madar_burkha.png",  3.60)
-image madar_happy   = vn_sprite("images/madar_happy.png",   3.60)
-image madar_sad     = vn_sprite("images/madar_sad.png",     3.60)
-image madar_shocked = vn_sprite("images/madar_shocked.png", 3.60)
+image madar_normal  = vn_sprite("images/madar_normal.png",  3.70)
+image madar_burkha  = vn_sprite("images/madar_burkha.png",  3.30)
+image madar_happy   = vn_sprite("images/madar_happy.png",   3.70)
+image madar_sad     = vn_sprite("images/madar_sad.png",     3.70)
+image madar_shocked = vn_sprite("images/madar_shocked.png", 3.70)
 
 # Dost
-image dost         = vn_sprite("images/dost.png",         3.25)
-image dost_happy   = vn_sprite("images/dost_happy.png",   3.25, crop=(0, 0, 251, 284))
-image dost_shocked = vn_sprite("images/dost_shocked.png", 3.25)
+image dost         = vn_sprite("images/dost.png",         3.60)
+image dost_happy   = vn_sprite("images/dost_happy.png",   3.60, crop=(0, 0, 251, 284))
+image dost_shocked = vn_sprite("images/dost_shocked.png", 3.60)
 
 # Pedar
-image pedar     = vn_sprite("images/pedar.png",     2.85)
-image pedar_sad = vn_sprite("images/pedar_sad.png", 2.85, crop=(0, 0, 294, 390))
+image pedar     = vn_sprite("images/pedar.png",     2.99)
+image pedar_sad = vn_sprite("images/pedar_sad.png", 2.99, crop=(0, 0, 294, 390))
 
 # Khwahar
-image khwahar_bride = vn_sprite("images/khwahar_bride.png", 2.48, crop=(0, 0, 289, 394))
-image khwahar_sad   = vn_sprite("images/khwahar_sad.png",   2.40)
-image khwahar_cry   = vn_sprite("images/khwahar_cry.png",   2.40)
-image khwahar_cry2  = vn_sprite("images/khwahar_cry2.png",  2.40)
-image khwahar2_sad  = vn_sprite("images/khwahar2_sad.png",  2.40)
-image khwahar2_cry  = vn_sprite("images/khwahar2_cry.png",  2.40)
+image khwahar_bride = vn_sprite("images/khwahar_bride.png", 2.70, crop=(0, 0, 289, 394))
+image khwahar_sad   = vn_sprite("images/khwahar_sad.png",   2.60)
+image khwahar_cry   = vn_sprite("images/khwahar_cry.png",   2.60)
+image khwahar_cry2  = vn_sprite("images/khwahar_cry2.png",  2.60)
+image khwahar2_sad  = vn_sprite("images/khwahar2_sad.png",  2.60)
+image khwahar2_cry  = vn_sprite("images/khwahar2_cry.png",  2.60)
 
 # Ostad
 image ostad        = vn_sprite("images/ostad.png",        2.72, crop=(0, 0, 341, 390))
-image ostad_angry  = vn_sprite("images/ostad_angry.png",  2.72)
-image ostad_awkard = vn_sprite("images/ostad_awkard.png", 2.72)
+image ostad_angry  = vn_sprite("images/ostad_angry.png",  3.15)
+image ostad_awkard = vn_sprite("images/ostad_awkard.png", 3.15)
 
 
 # Background images
@@ -198,6 +197,7 @@ label a:
     # Scene 2: A Few Days Later
     "Six days later..."
 
+    scene home1 with fade 
     show dad at stage_center_left with dissolve
     d "Have you thought of a name yet?"
 
@@ -454,7 +454,20 @@ label a:
     pause 0.5
     scene cafeteria1
     pause 0.5
-    scene cafeteria
+    scene cafeteria2
+    pause 0.5
+    scene cafeteria1
+    pause 0.5
+    scene cafeteria2
+    pause 0.5
+    scene cafeteria1
+    pause 0.5
+    scene cafeteria2
+    pause 0.5
+    scene cafeteria1
+    pause 0.5
+    scene cafeteria2
+
 
     show sirea at stage_right
     show melissa_normal at stage_left
@@ -1022,7 +1035,7 @@ label b:
         "Don't ruin your morning":
             M "whatever..."
     hide murad_normal
-    show murad_laugh at stage_left with dissolve
+    show murad_normal at stage_left with dissolve
     B "Oh crybaby is angry"
     hide me_normal
     show me_angry at stage_right, gentle_hop
@@ -1030,7 +1043,7 @@ label b:
     O "Kids, don't forget your lunch"
     B "I'll take both cuz she needs to lose some weight"
     K "Murad?"
-    hide murad_laugh
+    hide murad_normal
     show murad_normal at stage_center with dissolve
     B "Yes,khwahar"
     K "Could you take me to the market?"
@@ -1240,7 +1253,7 @@ label b:
     hide me_sad
     show me_angry at stage_right with dissolve
     M "Maybe your pedar? "
-    M "Mudar isn't taking me for sure"
+    M "Murad isn't taking me for sure"
     M "He didn't take Khwahar to market this morning"
     hide dost
     show dost_happy at stage_left with dissolve
@@ -1258,8 +1271,19 @@ label b:
     $ renpy.pause(0.5)
     scene cafeteria3
     $ renpy.pause(0.5)
-
-
+    scene cafeteria4
+    $ renpy.pause(0.5)
+    scene cafeteria3
+    $ renpy.pause(0.5)
+    scene cafeteria4
+    $ renpy.pause(0.5)
+    scene cafeteria3
+    $ renpy.pause(0.5)
+    scene cafeteria4
+    $ renpy.pause(0.5)
+    scene cafeteria3
+    $ renpy.pause(0.5)
+ 
     # Scene 8: Coming Home
     scene home1 with fade
 
@@ -1449,7 +1473,7 @@ label b:
     K "..."
     D "We'll discuss it again."
     hide khwahar2_sad
-    show khwahar_cry at stage_right with dissolve
+    show khwahar2_cry at stage_right with dissolve
     menu:
         "Sit beside Khwahar":
             M "Khwahar..."
@@ -1544,7 +1568,7 @@ label b:
     K "For how many years?"
     K "How times will you fail it"
     K "I failed it thrice...."
-    K "I'm still nowhere"
+    K "I'm still no where....."
     M "..."
     K "I don't want you to give up."
     hide me_sad
@@ -1582,7 +1606,7 @@ label b:
     scene black with fade
     "Six months later..."
     "A lot had changed since that night."
-    "She is 13....."
+    "I am 13  now....."
     "Today was Khwahar's wedding."
     scene home1 with fade
     show me_burkha at stage_right with dissolve
@@ -1627,7 +1651,7 @@ label b:
             K "A little."
 
     M "Do you want to get married?"
-    K "Me..."
+    K "..."
     K "I don't know what I want anymore."
     menu:
         "Ask if she wants to leave":
@@ -1674,9 +1698,9 @@ label b:
         "Let them have a moment":
             "I stepped back and watched them."
 
-        "Go hug Khwahar":
-            M "One more hug!"
-            K "Come here, azizam."
+        "Compliment Khwahar":
+            M "You look beautiful!"
+            K "Thank you, azizam."
 
         "Ask Pedar something":
             M "Pedar?"
@@ -1721,8 +1745,8 @@ label b:
     "But was either of them given a choice?"
 
     menu:
-        "Live her fate":
+        "Live the other fate":
             jump a
 
-        "End the story":
+        "End the novel":
             return
