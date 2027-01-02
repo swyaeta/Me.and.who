@@ -7,7 +7,7 @@ init -1 python:
         "sirea": 2.25,
         "jack": 2.25,
         "me": 2.25,
-        "me_angry": 2.85,
+        "me_angry": 2.95,
         "murad": 2.18,
         "ahmad": 2.25,
         "dost": 3.25,
