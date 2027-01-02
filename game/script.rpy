@@ -453,11 +453,11 @@ label a:
     m "Look! I brought a sandwich."
 
     scene cafeteria1
-    pause 0.1
+    pause 0.5
     scene cafeteria2
-    pause 0.1
+    pause 0.5
     scene cafeteria1
-    pause 0.1
+    pause 0.5
     scene cafeteria
 
     show sirea at stage_right
@@ -1257,11 +1257,11 @@ label b:
     hide dost_happy with dissolve
     hide me_happy with dissolve
     scene cafeteria3
-    $ renpy.pause(0.2)
+    $ renpy.pause(0.5)
     scene cafeteria4
-    $ renpy.pause(0.2)
+    $ renpy.pause(0.5)
     scene cafeteria3
-    $ renpy.pause(0.2)
+    $ renpy.pause(0.5)
 
 
     # Scene 8: Coming Home
