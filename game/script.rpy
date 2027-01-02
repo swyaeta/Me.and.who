@@ -170,7 +170,7 @@ label start:
             jump a
 
         "Option B":
-            jump option_b
+            jump b
 
 
 # Option A: Melissa
@@ -892,7 +892,7 @@ label a:
 
     menu:
         "Live her fate":
-            jump option_b
+            jump b
 
         "End story":
             return
@@ -900,7 +900,7 @@ label a:
 
 # Option B: Me
 
-label option_b:
+label b:
     # Scene 1: Birth
     scene hospital with fade
     show doctor at enter_from_left(0.50)
@@ -1397,8 +1397,6 @@ label option_b:
     "Maybe Dost and I could really go there."
     "I fell asleep thinking about all the things we could do."
 
-
-label scene_9:
     # Scene 9: The Next Morning
     scene bedroom with fade
     "The next morning..."
