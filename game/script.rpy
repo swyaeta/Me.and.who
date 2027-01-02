@@ -139,14 +139,14 @@ image grad2      = vn_bg("images/grad2.png")
 # Beginning
 
 label start:
-    play sound "audio/birth.mp3"
-    scene hospital with fade
-    $ renpy.pause(4.0, hard=True)
-    stop sound
 
     "2021."
     "Come on, one more push!"
-
+    play sound "audio/birth.mp3"
+    scene hospital with fade
+    $ renpy.pause(7.0, hard=True)
+    stop sound
+    
     show doctor at stage_center with dissolve
     doc "That's it! You're doing great!"
     hide doctor with dissolve
@@ -154,7 +154,7 @@ label start:
     scene heaven with fade
     play sound "audio/heaven.mp3"
     show angel at angel_float with dissolve
-    $ renpy.pause(4.0, hard=True)
+    $ renpy.pause(10.0, hard=True)
     stop sound
 
     A "Well, well... It's time!"
@@ -172,7 +172,6 @@ label start:
 # Option A: Melissa
 
 label a:
-    play music "audio/normal.mp3" fadein 1.0
     scene hospital with fade
 
     # Scene 1: Birth
@@ -915,7 +914,6 @@ label a:
 # Option B: Me
 
 label b:
-    play music "audio/normal2.mp3" fadein 2.0
     # Scene 1: Birth
     scene hospital with fade
     show doctor at enter_from_left(0.50)
@@ -1613,7 +1611,7 @@ label b:
     "Six months later..."
     "A lot had changed since that night."
     "I am 13  now....."
-    "Today was Khwahar's wedding."
+    "Today is Khwahar's wedding."
     scene home1 with fade
     show me_burkha at stage_right with dissolve
     show madar_burkha at stage_left with dissolve
