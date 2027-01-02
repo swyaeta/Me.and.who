@@ -139,8 +139,10 @@ image grad2      = vn_bg("images/grad2.png")
 # Beginning
 
 label start:
-    play music "audio/birth.mp3" fadein 1.0
+    play sound "audio/birth.mp3"
     scene hospital with fade
+    $ renpy.pause(4.0, hard=True)
+    stop sound
 
     "2021."
     "Come on, one more push!"
@@ -149,16 +151,15 @@ label start:
     doc "That's it! You're doing great!"
     hide doctor with dissolve
 
-    stop music fadeout 2.0
-    play sound "audio/heaven.mp3"
-
     scene heaven with fade
+    play sound "audio/heaven.mp3"
     show angel at angel_float with dissolve
+    $ renpy.pause(4.0, hard=True)
+    stop sound
 
     A "Well, well... It's time!"
 
     hide angel with dissolve
-    stop sound
 
     menu:
         "Option A":
@@ -429,7 +430,7 @@ label a:
             hide sirea_happy with dissolve
 
     play sound "audio/bell.mp3"
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
 
     t "Alright, that's enough for today. Remember, Friday is the final deadline!"
@@ -471,7 +472,7 @@ label a:
 
 
     scene cafeteria with fade
-    
+
     show sirea at stage_right
     show melissa_normal at stage_left
     m "I wish school was just eating and sleeping."
@@ -524,7 +525,7 @@ label a:
     show sirea at stage_right with dissolve
 
     play sound "audio/bell.mp3"
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
 
     s "Oh, we should go."
@@ -871,8 +872,8 @@ label a:
 
     m "I don't know what the future holds..."
     m "But I'll keep studying, not just for myself, but for every girl who deserves the chance to stand where I am today."
-    m "There is a girl somewhere in the world who is better than me and maybe can be a better doctor,nurse and anything she wants."
-    m "I will show the world, woman can lead and woman are equally worth as man"
+    m "There is a girl somewhere in the world who is better than me and maybe can be a better doctor,nurse and anything she wants but she is just not lucky enough as me to stand there."
+    m "I will show the world, woman can lead and woman are equally worth as a man."
 
     stop music fadeout 2.0
 
@@ -890,7 +891,7 @@ label a:
 
     s "GO, MELISSA!!"
 
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
 
     hide mom_happy with dissolve
@@ -900,7 +901,7 @@ label a:
 
     "..."
 
-    "MELISSA GRADUATES PRIMARY SCHOOL AND WILL LIVE HER LIFE AND BECOME ANYTHING SHE WANTS..."
+    "MELISSA GRADUATES PRIMARY SCHOOL AND WILL LIVE HER LIFE AND BECOME ANYTHING SHE WANT..."
     "BUT CAN ALL GIRLS AROUND THE WORLD DO THE SAME?"
 
     menu:
@@ -914,6 +915,7 @@ label a:
 # Option B: Me
 
 label b:
+    play music "audio/normal2.mp3" fadein 2.0
     # Scene 1: Birth
     scene hospital with fade
     show doctor at enter_from_left(0.50)
@@ -995,7 +997,7 @@ label b:
     O "I'll call your teacher"
     K "No ma"
     play sound "audio/ring.mp3"
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
     hide khwahar_sad with dissolve
     O "Alexa on the speakers, please"
@@ -1016,7 +1018,7 @@ label b:
     O "Alexa call the number again"
     "Calling tasam"
     play sound "audio/ring.mp3"
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
     "..."
     "Nobody picked up the call"
@@ -1214,7 +1216,7 @@ label b:
     T "Woman in foreign countries can study.."
     "Class:OooOoooo"
     play sound "audio/bell.mp3"
-    $ renpy.pause(2.0)
+    $ renpy.pause(4.0, hard=True)
     stop sound
     T "Goodbye class"
     hide ostad_awkard with dissolve
@@ -1287,7 +1289,7 @@ label b:
     $ renpy.pause(0.5)
     scene cafeteria3
     $ renpy.pause(0.5)
- 
+
     # Scene 8: Coming Home
     scene home1 with fade
 
