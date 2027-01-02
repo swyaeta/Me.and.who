@@ -132,7 +132,7 @@ image class2     = vn_bg("images/class2.png")
 image infirmary  = vn_bg("images/infirmary.png")
 image bedroom    = vn_bg("images/bedroom.png")
 image hallway    = vn_bg("images/hallway.png")
-image grad       = vn_bg("images/grad.png")
+image grad1      = vn_bg("images/grad1.png")
 image grad2      = vn_bg("images/grad2.png")
 
 
@@ -469,9 +469,11 @@ label a:
     scene cafeteria2
 
 
+
+    scene cafeteria with fade
+    
     show sirea at stage_right
     show melissa_normal at stage_left
-
     m "I wish school was just eating and sleeping."
     s "You'd get bored in two days."
     m "No, I wouldn't."
@@ -833,7 +835,7 @@ label a:
 
 
     # Scene 13: Final Act
-    scene grad with fade
+    scene grad2 with fade
 
     show teacher at enter_from_left(0.22)
     t "Melissa Ann Cooper!"
@@ -869,6 +871,8 @@ label a:
 
     m "I don't know what the future holds..."
     m "But I'll keep studying, not just for myself, but for every girl who deserves the chance to stand where I am today."
+    m "There is a girl somewhere in the world who is better than me and maybe can be a better doctor,nurse and anything she wants."
+    m "I will show the world, woman can lead and woman are equally worth as man"
 
     stop music fadeout 2.0
 
@@ -877,7 +881,7 @@ label a:
     hide melissa_grad with dissolve
     hide teacher with dissolve
 
-    scene grad2 with fade
+    scene grad1 with fade
 
     show mom_happy at grad_pos_1 with dissolve
     show marshall_laugh at grad_pos_2 with dissolve
@@ -896,14 +900,14 @@ label a:
 
     "..."
 
-    "MELISSA GRADUATES PRIMARY SCHOOL"
+    "MELISSA GRADUATES PRIMARY SCHOOL AND WILL LIVE HER LIFE AND BECOME ANYTHING SHE WANTS..."
     "BUT CAN ALL GIRLS AROUND THE WORLD DO THE SAME?"
 
     menu:
-        "Live her fate":
+        "Live the another fate":
             jump b
 
-        "End story":
+        "End the novel":
             return
 
 
