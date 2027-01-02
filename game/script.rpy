@@ -1,143 +1,148 @@
-﻿# defining characters
+﻿# ME AND WHO
+# Two girls born in 2021, with different lives.
 
-# both:
-define doc = Character("Nurse Eli")
-define A = Character("Angel")
+# Characters
+define doc = Character("Nurse Eli", color="#7ED6C8")
+define A   = Character("Angel",     color="#FFE082")
 
-# option a:
-define m = Character("Melissa")
-define b = Character("Marshall")
-define o = Character("Mom")
-define d = Character("Dad")
-define s = Character("Sirea")
-define t = Character("Teacher")
-define j = Character("Jack")
+# Option A 
+define m = Character("Melissa",  color="#FFB870")
+define b = Character("Marshall", color="#7FC8F8")
+define o = Character("Mom",      color="#F4A6B8")
+define d = Character("Dad",      color="#98D49E")
+define s = Character("Sirea",    color="#C8A8F8")
+define t = Character("Teacher",  color="#9EC5FE")
+define j = Character("Jack",     color="#FFD28A")
 
-# option b:
-define M = Character("Me")
-define S = Character("Dost")
-define B = Character("Murad")
-define O = Character("Mâdar")
-define D = Character("Pedar")
-define K = Character("Khwahar")
-define T = Character("Ostad")
-define a = Character("Ahmad")
-
-
-# melissa:
-image melissa_baby = "images/melissa_baby.png"
-image melissa_normal = "images/melissa_normal.png"
-image melissa_excited = "images/melissa_excited.png"
-image melissa_shocked = "images/melissa_shocked.png"
-image melissa_sad = "images/melissa_sad.png"
-image melissa_grad = "images/melissa_grad.png"
-image melissa_shy = "images/melissa_shy.png"
-image melissa_angry = "images/melissa_angry.png"
-
-# jack:
-image jack = "images/jack.png"
-image jack_shy = "images/jack_shy.png"
-
-# mom:
-image mom = "images/mom.png"
-image mom_sad = "images/mom_sad.png"
-image mom_happy = "images/mom_happy.png"
-
-# dad:
-image dad = "images/dad.png"
-image dad_cry = "images/dad_cry.png"
-image dad_shocked = "images/dad_shocked.png"
-
-# marshall:
-image marshall = "images/marshall.png"
-image marshall_laugh = "images/marshall_laugh.png"
-image marshall_baby = "images/marshall_baby.png"
-
-# teacher:
-image teacher = "images/teacher.png"
-image teacher_angry = "images/teacher_angry.png"
-
-# sirea:
-image sirea = "images/sirea.png"
-image sirea_grad = "images/sirea_grad.png"
-image sirea_happy = "images/sirea_happy.png"
-image sirea_sad = "images/sirea_sad.png"
-
-# doctor:
-image doctor = "images/doctor.png"
-
-# angel:
-image angel = "images/angel.png"
-
-# me:
-image me_burkha = "images/me_burkha.png" 
-image me_normal = "images/me_normal.png"
-image me_sad = "images/me_sad.png"
-image me_shocked = "images/me_shocked.png"
-image me_angry = "images/me_angry.png"
-image me_happy = "images/me_happy.png"
-image me_shy = "images/me_shy.png"
-image me_cry = "images/me_cry.png"
-
-# murad:
-image murad_normal = "images/murad.png"
-image murad_laugh = "images/murad_laugh.png"
-
-# ahmad:
-image ahmad = "images/ahmad.png"
-image ahmad_shy = "images/ahmad_shy.png"
-
-# mâdar:
-image madar = "images/madar.png"
-image madar_burkha = "images/madar_burkha.png"
-image madar_happy = "images/madar_happy.png"
-image madar_sad = "images/madar_sad.png"
-image madar_shocked = "images/madar_shocked.png"
-image madar_normal = "images/madar_normal.png"
-
-# dost:
-image dost = "images/dost.png"
-image dost_happy = "images/dost_happy.png"
-image dost_shocked = "images/dost_shocked.png"
-
-# pedar:
-image pedar = "images/pedar.png"
-image pedar_sad = "images/pedar_sad.png"
-
-# khwahar:
-image khwahar_bride = "images/khwahar_bride.png"
-image khwahar_sad = "images/khwahar_sad.png"
-image khwahar_cry = "images/khwahar_cry.png"
-image khwahar_cry2 = "images/khwahar_cry2.png"
-image khwahar_sad = "images/khwahar2_sad.png"
-image khwahar_cry = "images/khwahar2_cry.png"
+# Option B 
+define M = Character("Me",      color="#FFC085")
+define S = Character("Dost",    color="#D4A5F8")
+define B = Character("Murad",   color="#7AB8F5")
+define O = Character("Mâdar",   color="#F2A2B4")
+define D = Character("Pedar",   color="#A6CF9A")
+define K = Character("Khwahar", color="#F5B7C5")
+define T = Character("Ostad",   color="#A8C4E0")
+define a = Character("Ahmad",   color="#F7D188")
 
 
-# ostad:
-image ostad = "images/ostad.png"
-image ostad_angry = "images/ostad_angry.png"
-image ostad_awkard = "images/ostad_awkard.png"
-
-# backgrounds:
-image hospital = "images/hospital.png"
-image home1 = "images/home1.png"
-image home2 = "images/home2.png"
-image heaven = "images/heaven.png"
-image cafeteria = "images/cafeteria.png"
-image cafeteria1 = "images/cafeteria1.png"
-image cafeteria2 = "images/cafeteria2.png"
-image cafeteria3 = "images/cafeteria3.png"
-image cafeteria4 = "images/cafeteria4.png"
-image class1 = "images/class1.png"
-image class2 = "images/class2.png"
-image infirmary = "images/infirmary.png"
-image bedroom = "images/bedroom.png"
-image hallway = "images/hallway.png"
-image grad = "images/grad.png"
-image grad2 = "images/grad2.png"
 
 
-# starting
+# Melissa 
+image melissa_baby    = vn_sprite("images/melissa_baby.png",    1.65, crop=(0, 0, 286, 410))
+image melissa_normal  = vn_sprite("images/melissa_normal.png",  2.25, crop=(0, 0, 305, 386))
+image melissa_excited = vn_sprite("images/melissa_excited.png", 2.25, crop=(0, 0, 228, 364))
+image melissa_shocked = vn_sprite("images/melissa_shocked.png", 2.25, crop=(0, 0, 241, 360))
+image melissa_sad     = vn_sprite("images/melissa_sad.png",     2.25, crop=(0, 0, 314, 386))
+image melissa_grad    = vn_sprite("images/melissa_grad.png",    2.25, crop=(0, 0, 344, 394))
+image melissa_shy     = vn_sprite("images/melissa_shy.png",     2.25)
+image melissa_angry   = vn_sprite("images/melissa_angry.png",   2.25)
+
+# Jack 
+image jack     = vn_sprite("images/jack.png",     2.25)
+image jack_shy = vn_sprite("images/jack_shy.png", 2.25)
+
+# Mom 
+image mom       = vn_sprite("images/mom.png",       2.40, crop=(0, 0, 221, 328))
+image mom_sad   = vn_sprite("images/mom_sad.png",   2.40)
+image mom_happy = vn_sprite("images/mom_happy.png", 2.40)
+
+# Dad 
+image dad         = vn_sprite("images/dad.png",         2.85)
+image dad_cry     = vn_sprite("images/dad_cry.png",     2.85)
+image dad_shocked = vn_sprite("images/dad_shocked.png", 2.85)
+
+# Marshall 
+image marshall       = vn_sprite("images/marshall.png",       2.24, crop=(0, 0, 355, 386))
+image marshall_laugh = vn_sprite("images/marshall_laugh.png", 2.24)
+image marshall_baby  = vn_sprite("images/marshall_baby.png",  1.65)
+
+# Teacher 
+image teacher       = vn_sprite("images/teacher.png",       2.85, crop=(0, 0, 336, 386))
+image teacher_angry = vn_sprite("images/teacher_angry.png", 2.85)
+
+# Sirea 
+image sirea       = vn_sprite("images/sirea.png",       2.25)
+image sirea_grad  = vn_sprite("images/sirea_grad.png",  2.25, crop=(0, 0, 285, 388))
+image sirea_happy = vn_sprite("images/sirea_happy.png", 2.25)
+image sirea_sad   = vn_sprite("images/sirea_sad.png",   2.25)
+
+# Nurse Eli 
+image doctor = vn_sprite("images/doctor.png", 2.08, crop=(0, 0, 395, 458))
+
+# Angel 
+image angel = vn_sprite("images/angel.png", 2.50, crop=(125, 0, 218, 382))
+
+# Me 
+image me_burkha  = vn_sprite("images/me_burkha.png",  2.25, crop=(0, 0, 346, 386))
+image me_normal  = vn_sprite("images/me_normal.png",  2.25, crop=(0, 0, 356, 386))
+image me_sad     = vn_sprite("images/me_sad.png",     2.25)
+image me_shocked = vn_sprite("images/me_shocked.png", 2.25, crop=(0, 0, 323, 386))
+image me_angry   = vn_sprite("images/me_angry.png",   2.25)
+image me_happy   = vn_sprite("images/me_happy.png",   2.25)
+image me_shy     = vn_sprite("images/me_shy.png",     2.25)
+image me_cry     = vn_sprite("images/me_cry.png",     2.25, crop=(0, 0, 316, 386))
+
+# Murad 
+image murad_normal = vn_sprite("images/murad.png",       2.18, crop=(0, 0, 316, 390))
+image murad_laugh  = vn_sprite("images/murad_laugh.png", 2.18)
+
+# Ahmad 
+image ahmad     = vn_sprite("images/ahmad.png",     2.25)
+image ahmad_shy = vn_sprite("images/ahmad_shy.png", 2.25)
+
+# Mâdar 
+image madar         = vn_sprite("images/madar.png",         2.76)
+image madar_burkha  = vn_sprite("images/madar_burkha.png",  2.76)
+image madar_happy   = vn_sprite("images/madar_happy.png",   2.76)
+image madar_sad     = vn_sprite("images/madar_sad.png",     2.76)
+image madar_shocked = vn_sprite("images/madar_shocked.png", 2.76)
+image madar_normal  = vn_sprite("images/madar_normal.png",  2.76)
+
+# Dost 
+image dost         = vn_sprite("images/dost.png",         3.45)
+image dost_happy   = vn_sprite("images/dost_happy.png",   3.45, crop=(0, 0, 251, 284))
+image dost_shocked = vn_sprite("images/dost_shocked.png", 3.45)
+
+# Pedar (Adult tier)
+image pedar     = vn_sprite("images/pedar.png",     2.68)
+image pedar_sad = vn_sprite("images/pedar_sad.png", 2.68, crop=(0, 0, 294, 390))
+
+# Khwahar 
+image khwahar_bride = vn_sprite("images/khwahar_bride.png", 2.48, crop=(0, 0, 289, 394))
+image khwahar_sad   = vn_sprite("images/khwahar_sad.png",   2.40)
+image khwahar_cry   = vn_sprite("images/khwahar_cry.png",   2.40)
+image khwahar_cry2  = vn_sprite("images/khwahar_cry2.png",  2.40)
+image khwahar2_sad  = vn_sprite("images/khwahar2_sad.png",  2.40)
+image khwahar2_cry  = vn_sprite("images/khwahar2_cry.png",  2.40)
+
+# Ostad 
+image ostad        = vn_sprite("images/ostad.png",        2.72, crop=(0, 0, 341, 390))
+image ostad_angry  = vn_sprite("images/ostad_angry.png",  2.72)
+image ostad_awkard = vn_sprite("images/ostad_awkard.png", 2.72)
+
+
+# Background images
+
+image hospital   = vn_bg("images/hospital.png")
+image home1      = vn_bg("images/home1.png")
+image home2      = vn_bg("images/home2.png")
+image heaven     = vn_bg("images/heaven.png")
+image cafeteria  = vn_bg("images/cafeteria.png")
+image cafeteria1 = vn_bg("images/cafeteria1.png")
+image cafeteria2 = vn_bg("images/cafeteria2.png")
+image cafeteria3 = vn_bg("images/cafeteria3.png")
+image cafeteria4 = vn_bg("images/cafeteria4.png")
+image class1     = vn_bg("images/class1.png")
+image class2     = vn_bg("images/class2.png")
+image infirmary  = vn_bg("images/infirmary.png")
+image bedroom    = vn_bg("images/bedroom.png")
+image hallway    = vn_bg("images/hallway.png")
+image grad       = vn_bg("images/grad.png")
+image grad2      = vn_bg("images/grad2.png")
+
+
+# Beginning
+
 label start:
     play music "audio/birth.mp3" fadein 1.0
     scene hospital with fade
@@ -145,19 +150,19 @@ label start:
     "2021."
     "Come on, one more push!"
 
-    show doctor at center
+    show doctor at stage_center with dissolve
     doc "That's it! You're doing great!"
-    hide doctor
+    hide doctor with dissolve
 
     stop music fadeout 2.0
     play sound "audio/heaven.mp3"
 
     scene heaven with fade
-    show angel at center
+    show angel at angel_float with dissolve
 
     A "Well, well... It's time!"
 
-    hide angel
+    hide angel with dissolve
     stop sound
 
     menu:
@@ -168,81 +173,85 @@ label start:
             jump option_b
 
 
-# option a
+# Option A: Melissa
+
 label a:
     play music "audio/normal.mp3" fadein 1.0
     scene hospital with fade
 
-    show doctor at center
+    # Scene 1: Birth
+    show doctor at stage_center with dissolve
     doc "It's a girl!"
-    hide doctor
+    hide doctor with dissolve
 
-    show mom at center
+    show mom at stage_center_right with dissolve
     o "Oh my goodness... Look at her!"
     o "She has your eyes."
 
-    show dad_cry at left
+    show dad_cry at stage_center_left with dissolve
     d "And your smile."
     d "She's beautiful."
-    hide dad_cry
+    hide dad_cry with dissolve
 
-    show melissa_baby at center
+    show melissa_baby at stage_center_left with dissolve
     m "Aghhh...!"
-    hide melissa_baby
+    hide melissa_baby with dissolve
+    hide mom with dissolve
 
 
-    # scene 2: few days later
+    # Scene 2: A Few Days Later
     "Six days later..."
 
-    show dad at center
+    show dad at stage_center_left with dissolve
     d "Have you thought of a name yet?"
 
-    show mom at right
+    show mom at stage_right with dissolve
     o "Melissa."
 
     d "Melissa..."
     d "And Marshall. Melissa and Marshall."
 
-    hide dad
-    show marshall_baby at left with moveinleft
+    hide dad with dissolve
+    show marshall_baby at enter_from_left(0.18)
     b "Meligaa!"
-    show melissa_baby at center
+    show melissa_baby at stage_center with dissolve
     o "I think he likes the name."
 
-    hide mom
-    hide dad
-    hide marshall_baby
+    hide mom with dissolve
+    hide melissa_baby with dissolve
+    hide marshall_baby with dissolve
 
 
-    # scene 3: leaving for school
+    # Scene 3: Leaving for School
     scene home2 with fade
 
-    show marshall at center
+    show marshall at stage_center with dissolve
     b "Hurry up! I'm leaving without you."
 
-    show melissa_angry at right with moveinright
+    show melissa_angry at enter_from_right(0.82)
     m "Then leave! Nobody asked you to wait."
 
-    show mom at left with moveinright
+    show mom at enter_from_left(0.18)
     o "Marshall! Melissa! Your lunches!"
 
     b "Got it, Mom!"
     m "I already have mine!"
     b "Then why are you still standing there?"
+    show melissa_angry at stage_right, gentle_hop
     m "MARSHALL!"
 
-    hide melissa_angry
-    hide marshall
-    hide mom
+    hide melissa_angry with dissolve
+    hide marshall with dissolve
+    hide mom with dissolve
 
 
-    # scene 4: encounter with her crush
+    # Scene 4: Encounter with Her Crush
     scene hallway with fade
 
-    show sirea at left with moveinleft
+    show sirea at enter_from_left(0.18)
     s "So, how was your weekend?"
 
-    show melissa_normal at center
+    show melissa_normal at stage_center with dissolve
     m "Honestly? Marshall."
 
     s "What about him?"
@@ -252,7 +261,7 @@ label a:
     s "Wait. Is that Jack?"
 
     hide melissa_normal
-    show melissa_shy at center
+    show melissa_shy at stage_center with dissolve
 
     m "What? Where?"
     s "Right there. Don't turn around!"
@@ -260,12 +269,12 @@ label a:
     m "I'm not turning around!"
     m "Does my hair look okay?"
 
-    show jack at right with moveinright
+    show jack at enter_from_right(0.82)
     j "Hey, Sirea!"
     j "Hey, Melissa."
 
     hide sirea
-    show sirea_happy at left
+    show sirea_happy at stage_left with dissolve
 
     menu:
         "Say hi back":
@@ -276,17 +285,19 @@ label a:
             j "You can ask me if you need help, Melissa Ann."
 
             hide jack
-            show jack_shy at right
+            show jack_shy at stage_right with dissolve
 
             j "Anyway, see you around."
-            hide jack_shy with moveoutright
+            show jack_shy at exit_to_right
+            pause 0.45
+            hide jack_shy
 
         "Go to class":
             j "See you later, Melissa Ann."
-            hide jack
+            hide jack with dissolve
 
     hide melissa_shy
-    show melissa_excited at center
+    show melissa_excited at stage_center, gentle_hop
 
     m "He remembers my name!"
 
@@ -301,22 +312,22 @@ label a:
     s "Am I?"
 
     hide melissa_excited
-    show melissa_shy at center
+    show melissa_shy at stage_center with dissolve
 
     m "Please shut up."
 
-    hide sirea_happy
-    hide melissa_shy
+    hide sirea_happy with dissolve
+    hide melissa_shy with dissolve
 
 
-    # scene 5: homework
+    # Scene 5: Homework
     scene class1 with fade
 
-    show teacher at right with moveinright
+    show teacher at enter_from_right(0.78)
     t "Good morning, everyone!"
     t "Just a reminder: tomorrow is the final day to submit your projects."
 
-    show melissa_shocked at left
+    show melissa_shocked at stage_left, gentle_hop
     m "Tomorrow?!"
     m "I thought we had until next Monday!"
 
@@ -326,33 +337,33 @@ label a:
     menu:
         "Make an excuse":
             hide melissa_shocked
-            show melissa_sad at left
+            show melissa_sad at stage_left with dissolve
 
             m "I've been having some trouble finishing it."
             m "Could I please have a little more time?"
 
         "Apologize":
             hide melissa_shocked
-            show melissa_sad at left
+            show melissa_sad at stage_left with dissolve
 
             m "I completely forgot."
             m "I'm sorry, teacher. I'll try to finish it."
 
     hide teacher
-    hide melissa_sad
+    hide melissa_sad with dissolve
 
-    show teacher_angry at right
+    show teacher_angry at stage_right with dissolve
     t "Alright. I'll give everyone until Friday."
     t "But this is the final extension. Please don't waste it."
 
-    hide teacher_angry
+    hide teacher_angry with dissolve
 
     scene class2 with fade
 
-    show sirea at center
+    show sirea at stage_center_left with dissolve
     s "You looked like you were about to faint."
 
-    show melissa_normal at right
+    show melissa_normal at stage_center_right with dissolve
     m "I basically did."
 
     s "Four more days, though."
@@ -360,14 +371,14 @@ label a:
     s "And you're probably going to spend all four panicking."
     m "LOL, for sure."
 
-    hide sirea
-    hide melissa_normal
+    hide sirea with dissolve
+    hide melissa_normal with dissolve
 
 
-    # scene 6: future goals
+    # Scene 6: Future Goals
     scene class1 with fade
 
-    show teacher at center
+    show teacher at stage_center with dissolve
     t "Alright, everyone. Before we finish, I want to hear something from you."
     t "What do you want to be when you grow up?"
 
@@ -380,7 +391,7 @@ label a:
 
     menu:
         "Go first":
-            show melissa_excited at left with moveinright
+            show melissa_excited at enter_from_left(0.18)
 
             m "Me! Me!"
             t "Alright, Melissa. What's your dream?"
@@ -406,10 +417,10 @@ label a:
             t "I hope you get the chance to do exactly that."
             m "Thank you, teacher!"
 
-            hide melissa_excited
+            hide melissa_excited with dissolve
 
         "Stay quiet":
-            show sirea_happy at left with moveinright
+            show sirea_happy at enter_from_left(0.18)
 
             s "I want to be an engineer."
             s "And maybe a dancer too."
@@ -419,7 +430,7 @@ label a:
             t "Fair enough. You can do anything if you keep working on it."
             s "I will!"
 
-            hide sirea_happy
+            hide sirea_happy with dissolve
 
     play sound "audio/bell.mp3"
     $ renpy.pause(2.0)
@@ -429,13 +440,13 @@ label a:
     "Yes, teacher!"
 
 
-    # scene 7: cafeteria
+    # Scene 7: Cafeteria
     scene cafeteria with fade
 
-    show sirea at right with moveinright
+    show sirea at enter_from_right(0.78)
     s "Ew. What even is this?"
 
-    show melissa_normal at left with moveinleft
+    show melissa_normal at enter_from_left(0.22)
     m "Lunch."
     s "Very funny."
     m "Should've brought food from home."
@@ -449,8 +460,8 @@ label a:
     pause 0.1
     scene cafeteria
 
-    show sirea at right
-    show melissa_normal at left
+    show sirea at stage_right
+    show melissa_normal at stage_left
 
     m "I wish school was just eating and sleeping."
     s "You'd get bored in two days."
@@ -460,7 +471,7 @@ label a:
     m "Anyway, what's today's fun fact?"
 
     hide sirea
-    show sirea_sad at right
+    show sirea_sad at stage_right with dissolve
 
     s "Actually... it's not really a fun fact."
 
@@ -481,7 +492,7 @@ label a:
     s "The Taliban took control again in 2021. They started restricting girls' education."
 
     hide melissa_normal
-    show melissa_shocked at left
+    show melissa_shocked at stage_left with dissolve
 
     m "2021?"
     m "That's... our birth year."
@@ -499,7 +510,7 @@ label a:
     s "I know. I didn't really know what to say when my sister told me."
 
     hide sirea_sad
-    show sirea at right
+    show sirea at stage_right with dissolve
 
     play sound "audio/bell.mp3"
     $ renpy.pause(2.0)
@@ -507,17 +518,19 @@ label a:
 
     s "Oh, we should go."
 
-    hide sirea with moveoutright
+    show sirea at exit_to_right(0.78)
+    pause 0.45
+    hide sirea
     m "Wait, Sirea..."
 
-    hide melissa_shocked
+    hide melissa_shocked with dissolve
 
 
-    # scene 8: chat with the nurse
+    # Scene 8: Chat with the Nurse
     scene infirmary with fade
 
-    show doctor at left
-    show melissa_sad at right with moveinright
+    show doctor at stage_left with dissolve
+    show melissa_sad at enter_from_right(0.78)
 
     doc "Hey, Melissa."
     m "Hi, Nurse Eli."
@@ -547,8 +560,8 @@ label a:
 
             doc "Alright. Take a little break, okay?"
 
-            hide doctor
-            hide melissa_sad
+            hide doctor with dissolve
+            hide melissa_sad with dissolve
 
         "Stay silent":
             m "It's nothing."
@@ -557,32 +570,32 @@ label a:
 
             doc "Alright. Take a moment to rest."
 
-            hide doctor
-            hide melissa_sad
+            hide doctor with dissolve
+            hide melissa_sad with dissolve
 
 
-    # scene 9: back home
+    # Scene 9: Back Home
     scene home1 with fade
 
-    show dad at left
+    show dad at stage_left with dissolve
     d "There's my princess."
 
-    show marshall at center
+    show marshall at stage_center with dissolve
     b "Dad, I'm not your princess."
     d "You're my princess too."
 
-    show melissa_sad at right with moveinright
+    show melissa_sad at enter_from_right(0.82)
 
     d "Hey, Melissa."
     d "Long day?"
 
     hide marshall
-    show marshall_laugh at center
+    show marshall_laugh at stage_center with dissolve
 
     m "You look like you got stung by a bee."
 
     hide melissa_sad
-    show melissa_angry at right
+    show melissa_angry at stage_right, gentle_hop
 
     m "Marshall!"
     b "What? You do!"
@@ -595,12 +608,12 @@ label a:
 
     d "Seriously, though. Is something bothering you?"
 
-    hide marshall_laugh
+    hide marshall_laugh with dissolve
 
     menu:
         "Tell him about the girls":
             hide melissa_angry
-            show melissa_sad at right
+            show melissa_sad at stage_right with dissolve
 
             m "Daddy?"
             d "Hmm?"
@@ -618,7 +631,7 @@ label a:
             m "They can go to school when they're little, but then they're not allowed to continue."
 
             hide dad
-            show dad_shocked at left
+            show dad_shocked at stage_left with dissolve
 
             d "That's... really terrible."
 
@@ -634,23 +647,23 @@ label a:
             m "Never mind."
             m "I'm going to my room."
 
-            hide melissa_sad
+            hide melissa_sad with dissolve
 
         "Go to your room":
             m "I'm just tired, Dad."
             d "Alright. Get some rest."
             m "Goodnight."
 
-            hide melissa_angry
+            hide melissa_angry with dissolve
 
 
-    # scene 10: chat with mom
+    # Scene 10: Chat with Mom
     scene bedroom with fade
 
-    show melissa_normal at center
+    show melissa_normal at stage_center_left with dissolve
     m "..."
 
-    show mom at right with moveinright
+    show mom at enter_from_right(0.78)
 
     o "Hi, baby..."
     o "Have you tried on your dress yet?"
@@ -658,7 +671,7 @@ label a:
     m "No, Mom..."
 
     hide melissa_normal
-    show melissa_sad at center
+    show melissa_sad at stage_center_left with dissolve
 
     m "Mom?"
     o "Yes, sweetheart?"
@@ -667,7 +680,7 @@ label a:
     m "Would my life have been different today?"
 
     hide mom
-    show mom_sad at right
+    show mom_sad at stage_right with dissolve
 
     o "Sadly, yes. It could have been."
     o "..."
@@ -693,7 +706,7 @@ label a:
             m "They deserve everything I get."
 
     hide mom_sad
-    show mom at right
+    show mom at stage_right with dissolve
 
     o "You know, learning and speaking up about these things matters too."
     o "You don't have to solve everything by yourself."
@@ -704,48 +717,50 @@ label a:
         "Okay! I'll be right back.":
             m "Okay! Mom!"
 
-            hide melissa_sad
-            show melissa_grad at left
+            hide melissa_sad with dissolve
+            show melissa_grad at stage_center_left with dissolve
             m "Mooom!"
             hide mom
-            show mom_happy at right
+            show mom_happy at stage_right with dissolve
             o "Oh, my little girl!"
             o "You look precious."
 
         "Go to sleep":
             m "No, Mom. I wanna sleep."
-            hide melissa_sad
+            hide melissa_sad with dissolve
             o "Okay, baby. I'll let you rest."
             m "..."
             m "Yes, Mom."
 
-            hide mom
-            hide melissa_sad
+            hide mom with dissolve
 
 
-    # scene 11: graduation day
+    # Scene 11: Graduation Day
     scene home1 with fade
 
-    show mom_happy at center
+    show mom_happy at stage_center with dissolve
     o "Sweetieeeee!"
     o "Wake up or you'll be late!"
 
-    show dad at left
+    show dad at stage_left with dissolve
     d "Darling?"
     d "Where is my tie?"
     o "It's under that table!"
 
-    hide dad with moveoutleft
-    show melissa_grad at left with moveinleft
+    show dad at exit_to_left
+    pause 0.45
+    hide dad
+    show melissa_grad at enter_from_left(0.18)
 
     m "MOM!"
     o "Oh, my little girl!"
     o "You look so precious!"
 
-    show marshall_laugh at right
+    show marshall_laugh at stage_right with dissolve
 
     b "Stop the cap, Mom."
     b "You look ugly."
+    show melissa_grad at stage_left, gentle_hop
     m "MARSHALL!"
 
     menu:
@@ -758,25 +773,25 @@ label a:
             m "I'm not wasting my graduation morning on you."
             b "Whatever, monkeyface."
 
-    hide melissa_grad
-    hide mom_happy
-    hide marshall_laugh
+    hide melissa_grad with dissolve
+    hide mom_happy with dissolve
+    hide marshall_laugh with dissolve
 
 
-    # scene 12: start of the day
+    # Scene 12: Start of the Day
     scene hallway with fade
 
-    show teacher at left
+    show teacher at stage_left with dissolve
     t "Welcome, Melissa!"
 
-    show melissa_grad at center with moveinright
+    show melissa_grad at enter_from_right(0.50)
     m "Thank you, Teacher!"
     t "Hello, Mrs. Cooper."
-    show mom_happy at right with moveinright
+    show mom_happy at enter_from_right(0.82)
     o "Hello, Mr. John!"
     t "You should join the other parents."
     o "Of course!"
-    hide teacher
+    hide teacher with dissolve
 
     menu:
         "Stay with Mom for a little longer":
@@ -787,16 +802,16 @@ label a:
             m "I'm a little nervous."
             o "You've worked so hard to get here."
 
-            hide mom_happy
+            hide mom_happy with dissolve
 
         "Go find Sirea":
             m "I'll go find Sirea!"
             o "Go on, sweetheart. Enjoy your day."
             m "I will!"
 
-            show sirea_grad at left with moveinleft
+            show sirea_grad at enter_from_left(0.22)
 
-            hide mom_happy
+            hide mom_happy with dissolve
 
             s "MELISSA!"
             m "SIREA!"
@@ -804,17 +819,17 @@ label a:
             s "Look at us! We look so smart and grown-up!"
             m "I know! It feels unreal."
 
-    hide sirea_grad
-    hide melissa_grad
+    hide sirea_grad with dissolve
+    hide melissa_grad with dissolve
 
 
-    # scene 13: final act
+    # Scene 13: Final Act
     scene grad with fade
 
-    show teacher at left with moveinleft
+    show teacher at enter_from_left(0.22)
     t "Melissa Ann Cooper!"
 
-    show melissa_grad at center with moveinright
+    show melissa_grad at enter_from_right(0.68)
     m "..."
 
     t "Congratulations, Melissa!"
@@ -850,25 +865,25 @@ label a:
 
     play sound "audio/clap.mp3"
 
-    hide melissa_grad
-    hide teacher
+    hide melissa_grad with dissolve
+    hide teacher with dissolve
 
-    scene grad2
+    scene grad2 with fade
 
-    show mom_happy at left
-    show marshall_laugh at center
-    show dad_cry at right
-    show sirea_grad at truecenter
+    show mom_happy at grad_pos_1 with dissolve
+    show marshall_laugh at grad_pos_2 with dissolve
+    show sirea_grad at grad_pos_3 with dissolve
+    show dad_cry at grad_pos_4 with dissolve
 
     s "GO, MELISSA!!"
 
     $ renpy.pause(2.0)
     stop sound
 
-    hide mom_happy
-    hide dad_cry
-    hide marshall_laugh
-    hide sirea_grad
+    hide mom_happy with dissolve
+    hide dad_cry with dissolve
+    hide marshall_laugh with dissolve
+    hide sirea_grad with dissolve
 
     "..."
 
@@ -883,81 +898,85 @@ label a:
             return
 
 
-# option b
+# Option B: Me
+
 label option_b:
+    # Scene 1: Birth
     scene hospital with fade
-    show doctor with moveinleft
+    show doctor at enter_from_left(0.50)
     doc "Mobārak bāshe!"
     doc "A Shahzadi has taken birth!"
-    hide doctor
-    show madar at right
+    hide doctor with dissolve
+
+    show madar at stage_right with dissolve
     O "My beautiful girl"
-    show pedar_sad with moveinleft
+    show pedar_sad at enter_from_left(0.22)
     D "My daughter"
     O "She has your eyes and hair"
     D "She is so beautiful"
-    hide pedar_sad
-    hide madar
-    show melissa_baby at center
+    hide pedar_sad with dissolve
+    hide madar with dissolve
+
+    show melissa_baby at stage_center with dissolve
     M "AGHH!!!"
-    hide melissa_baby
+    hide melissa_baby with dissolve
 
 
-    # scene 2: The news
+    # Scene 2: The News
     scene home1 with fade
-    show madar_happy at left
+    show madar_happy at stage_left with dissolve
     O "My shazadi is 6 days old"
     O "My princess"
-    show khwahar_sad with moveinright
+    show khwahar_sad at enter_from_right(0.82)
     hide madar_happy
-    show madar at left
+    show madar at stage_left with dissolve
     O "What happened jan?"
     K "Mâdar"
     hide khwahar_sad
-    show khwahar_cry at right
+    show khwahar_cry at stage_right with dissolve
     K "Mâdar..."
     K "....."
     hide madar
-    show madar_sad at left
+    show madar_sad at stage_left with dissolve
     O "Azizam"
     O "Anything you wanna say?"
     O "Did anyone hurt you or say something to you?"
     hide khwahar_cry
-    show khwahar_cry2 at right
+    show khwahar_cry2 at stage_right with dissolve
     K "They said I can't..."
     O "Can't what Azizam?"
     K "......i can't continue grade 7"
     hide khwahar_cry2
-    show khwahar_cry at right
+    show khwahar_cry at stage_right with dissolve
     K "They said girls can't study anymore"
     hide madar_sad
-    show madar_shocked at left
+    show madar_shocked at stage_left with dissolve
     O "What?"
     O "Azizam, you forgot to do some homework?"
     K "Mâdar"
     K "I can't go"
     hide khwahar_cry
-    show khwahar_cry2 at right
+    show khwahar_cry2 at stage_right with dissolve
     K "Can't go "
     O "Jan, please don't cry"
     O "Where is Murad?"
     O "Why did you come home so fast?why are you crying?your brother is alone?"
     hide khwahar_cry2
-    show khwahar_sad at right
+    show khwahar_sad at stage_right with dissolve
     K "He's at school"
     hide madar_shocked
-    show madar_sad at left
+    show madar_sad at stage_left with dissolve
     O "Why are you here then ?"
     K "My teacher said.."
     K "Girls can't study after grade 6 from now"
     hide madar_sad
-    show madar_shocked at left
+    show madar_shocked at stage_left with dissolve
     O "What? "
     O "Azizam"
     O "Who said that?"
     O "Girls can do anything"
     hide madar_shocked
-    show madar at left
+    show madar at stage_left with dissolve
     O "Mâdar is also a professor"
     O "Don't cry jan"
     O "I'll call your teacher"
@@ -965,7 +984,7 @@ label option_b:
     play sound "audio/ring.mp3"
     $ renpy.pause(2.0)
     stop sound
-    hide khwahar_sad
+    hide khwahar_sad with dissolve
     O "Alexa on the speakers, please"
     "Salām madam!"
     O "Hello tasam"
@@ -978,7 +997,7 @@ label option_b:
     "...."
     "I hope you could mail your resination letter soon"
     hide madar
-    show madar_shocked at left
+    show madar_shocked at stage_left with dissolve
     O "Hello??"
     O "Hello?? tasam?"
     O "Alexa call the number again"
@@ -988,17 +1007,17 @@ label option_b:
     stop sound
     "..."
     "Nobody picked up the call"
-    hide madar_shocked
+    hide madar_shocked with dissolve
     scene black with fade
 
 
-    # scene 3 : Me's school day
+    # Scene 3: Me's School Day
     "...."
     scene home2 with fade
-    show murad_normal at left
+    show murad_normal at stage_left with dissolve
     B "Come fast loser!"
     B "I'm gonna leave you and go"
-    show me_normal with moveinright
+    show me_normal at enter_from_right(0.78)
     M "Goooo, I don't care "
     B "okay crybaby!"
     menu:
@@ -1006,16 +1025,17 @@ label option_b:
             M "Better than to be ugly like you"
         "Don't ruin your morning":
             M "whatever..."
-    show murad_laugh at left
+    hide murad_normal
+    show murad_laugh at stage_left with dissolve
     B "Oh crybaby is angry"
     hide me_normal
-    show me_angry at right
+    show me_angry at stage_right, gentle_hop
     M "Maaa"
     O "Kids, don't forget your lunch"
     B "I'll take both cuz she needs to lose some weight"
     K "Murad?"
     hide murad_laugh
-    show murad_normal at right
+    show murad_normal at stage_center with dissolve
     B "Yes,khwahar"
     K "Could you take me to the market?"
     K "Can you come home early?"
@@ -1025,29 +1045,29 @@ label option_b:
     K "Oh ok Mâdar"
 
 
-    # scene 4 : hallway
+    # Scene 4: Hallway
     scene hallway with fade
-    show dost at left
-    show me_normal at center
+    show dost at stage_left with dissolve
+    show me_normal at stage_center with dissolve
     S "How was your weekend?"
     M "nthg, couldn't go anywhere"
     M "Pedar wasn't home and murad has his stupid football"
     hide dost
-    show dost_happy at left
+    show dost_happy at stage_left with dissolve
     S "Ahmad is here!!"
     hide me_normal
-    show me_shy at center
+    show me_shy at stage_center with dissolve
     M "IS my hair fine?"
     M "My dress?"
     S "He's coming here!!"
-    show ahmad at right
+    show ahmad at enter_from_right(0.82)
     a "hello girls"
     S "hi"
     menu:
         "Say a hi":
             M "Hi ahmad"
             hide ahmad
-            show ahmad_shy at right
+            show ahmad_shy at stage_right with dissolve
             a "you.."
             M "me?"
             a "I have something for you.."
@@ -1055,19 +1075,22 @@ label option_b:
             a "yes!"
             a "I thought you'd like some books?"
             hide me_shy
-            show me_happy at center
+            show me_happy at stage_center with dissolve
             M "Books for me?"
             a "..."
             a "yes please take them"
             a "I'm late for english byeee"
+            show ahmad_shy at exit_to_right
+            pause 0.45
             hide ahmad_shy
             M "wait!thanky..."
 
         "Stay slient":
             M ".."
-            show me_normal
+            hide me_shy
+            show me_normal at stage_center with dissolve
             hide ahmad
-            show ahmad_shy at right
+            show ahmad_shy at stage_right with dissolve
             a "I.."
             a "Have something"
             M "Huh? What?"
@@ -1075,88 +1098,92 @@ label option_b:
             a " I mean, I got you books.."
             a "I thought you'd like them"
             hide me_normal
-            show me_happy at center
+            show me_happy at stage_center with dissolve
             M "Books for me?"
             a "yess, i mean"
             a "byeei, i'm late to my class"
-            hide ahmad
+            show ahmad_shy at exit_to_right
+            pause 0.45
+            hide ahmad_shy
             M "wait! thanky..."
 
     S "Books for you..aghhhhh"
     hide me_happy
-    show me_shy at right
+    show me_shy at stage_center_right with dissolve
     M "I meann"
     M "Maybe a goodbye gift?"
     S "Or not?"
-    hide me_shy
-    hide dost_happy
+    hide me_shy with dissolve
+    hide dost_happy with dissolve
 
 
-    # scene 6: class
+    # Scene 6: Class
     scene class1 with fade
-    show ostad at right
+    show ostad at stage_right with dissolve
     T "Morning children"
     T "Has everyone brought their homework?"
     T "I'm not going to grade it tomorrow"
-    show me_normal at left
+    show me_normal at stage_left with dissolve
     M "Teacher! "
     M " I have done it...Could you grade at it?"
     "Class:But we haven't"
-    hide me_normal
-    show ostad_angry at center
+    hide ostad
+    show ostad_angry at stage_center with dissolve
     T "So only she is the only who has done the homework?"
     hide me_normal
-    show me_happy at left
+    show me_happy at stage_left with dissolve
     hide ostad_angry
-    show ostad at center
+    show ostad at stage_center with dissolve
     T "Could you show the class the homework?"
     menu:
         "Teach the class":
-            hide ostad
-            show me_normal at center
+            hide ostad with dissolve
+            hide me_happy
+            show me_normal at stage_center with dissolve
             M "Ok teacher"
             M "Here, x is an unknown number. We need to find what number we add to 12 to get 25...."
             hide me_normal
             scene class1 with fade
-            show ostad at center
-            show me_normal at left
+            show ostad at stage_center with dissolve
+            show me_normal at stage_left with dissolve
             T "Great job"
             T "Who taught this? This is not how I usually solve the questions"
             T "My madar did.."
-            hide ostad
-            hide me_normal
+            hide ostad with dissolve
+            hide me_normal with dissolve
 
         "No":
+            hide me_happy
+            show me_normal at stage_left with dissolve
             M "Sorry, teacher..."
             M "My mom taught it so, I can't explain it properly "
             T "Thats fine, take you seat"
-            hide me_normal
+            hide me_normal with dissolve
 
     hide ostad
-    show ostad at center
-    hide me_happy
+    show ostad at stage_center with dissolve
     T "Class, I'll won't be coming tomorrow"
     T "You can get your homework graded by Teacher Farid"
-    show dost_happy with moveinleft
+    show dost_happy at enter_from_left(0.18)
     S "Where are you going sir?"
     T "I.."
     hide ostad
-    show ostad_awkard at center
+    show ostad_awkard at stage_center with dissolve
     T "I'm going to my sister's graduation"
     S "oh!"
     S "Is graduation earlier in her school?"
-    T"..."
+    T "..."
     T "She is graduating.."
     T "University"
     "Class: AGhhh!!"
     "Class:What is a university?"
-    hide dost_happy
-    show ostad_awkard at center
+    hide dost_happy with dissolve
+    show ostad_awkard at stage_center
     T "University is a place where you study after highschool and become something"
     hide ostad_awkard
-    scene class2
-    show dost_shocked at left
-    show me_shocked at right
+    scene class2 with fade
+    show dost_shocked at stage_left with dissolve
+    show me_shocked at stage_right with dissolve
     M "Isn't your sister a girl?"
     T "Ofc she is"
     M "Is she a teacher?"
@@ -1165,25 +1192,25 @@ label option_b:
     S "But how?"
     T "She lives in USA"
     T "She went to USA 14 years ago with our pedar"
-    show ahmad at center
+    show ahmad at stage_center with dissolve
     a "So girls can..."
     a "Be engineers?"
     hide me_shocked
-    scene class1
-    show ostad_awkard
+    scene class1 with fade
+    show ostad_awkard at stage_center with dissolve
     T "Woman in foreign countries can study.."
     "Class:OooOoooo"
     play sound "audio/bell.mp3"
     $ renpy.pause(2.0)
     stop sound
     T "Goodbye class"
-    hide ostad_awkard
+    hide ostad_awkard with dissolve
 
 
-    # scene 7: realization
+    # Scene 7: Realization
     scene cafeteria with fade
-    show me_sad with moveinright
-    show dost with moveinleft
+    show me_sad at enter_from_right(0.78)
+    show dost at enter_from_left(0.22)
     S "What even is this food!"
     S "Your kabuli pulao looks so nice "
     M "They can..."
@@ -1192,12 +1219,12 @@ label option_b:
     M "They can study!"
     S "Oh yea, in some UA...place right?"
     hide dost
-    show dost_happy at left
+    show dost_happy at stage_left with dissolve
     S "Your pulao is getting coldddd!!"
     M "Forget puloa!"
     M "Woman can study?!"
     hide dost_happy
-    show dost at left
+    show dost at stage_left with dissolve
     M "Woman can be engineers.."
     M "Maybe they can be doctors and nurse and even teachers "
     S "No! teacher said they can be engineers in a place SA"
@@ -1215,20 +1242,20 @@ label option_b:
     S "But? we need a man too "
     S "We will turn 13 soon"
     hide me_sad
-    show me_angry at left
+    show me_angry at stage_right with dissolve
     M "Maybe your pedar? "
     M "Mudar isn't taking me for sure"
     M "He didn't take Khwahar to market this morning"
     hide dost
-    show dost_happy at right
+    show dost_happy at stage_left with dissolve
     S "OkaY i'll ask him"
     S "By the way"
     S "The pulao is getting cold"
     hide me_angry
-    show me_happy at left
+    show me_happy at stage_right with dissolve
     M "HAHA ok, eat"
-    hide dost_happy
-    hide me_happy
+    hide dost_happy with dissolve
+    hide me_happy with dissolve
     scene cafeteria3
     $ renpy.pause(0.2)
     scene cafeteria4
@@ -1237,13 +1264,13 @@ label option_b:
     $ renpy.pause(0.2)
 
 
-    # scene 8: coming home
+    # Scene 8: Coming Home
     scene home1 with fade
 
-    show me_normal at right with moveinright
+    show me_normal at enter_from_right(0.78)
     M "Mâdar! I'm home!"
 
-    show madar_burkha at left
+    show madar_burkha at stage_left with dissolve
     O "Salām, azizam."
     O "How was school?"
     M "Mom, you went to market?"
@@ -1306,7 +1333,7 @@ label option_b:
     M "Maybe he could take me with him!"
     O "And what did her father say?"
     hide me_normal
-    show me_happy at right
+    show me_happy at stage_right with dissolve
     M "..."
     M "But Mâdar, imagine!"
     M "Dost and I could study there!"
@@ -1332,7 +1359,7 @@ label option_b:
     O "They wanted me to resign."
     O "I couldn't even return to the classroom."
     hide me_happy
-    show me_angry at right
+    show me_angry at stage_right with dissolve
 
     menu:
         "Ask why":
@@ -1361,8 +1388,8 @@ label option_b:
     M "Or i'll fail and repeat a year"
     O "First, finish your homework."
     M "Mâdar!"
-    hide madar_burkha
-    hide me_angry
+    hide madar_burkha with dissolve
+    hide me_angry with dissolve
     scene black with fade
     "That night, I couldn't stop thinking about the USA."
     "Maybe there were other places where we can study"
@@ -1372,14 +1399,14 @@ label option_b:
 
 
 label scene_9:
-    # scene 9: the next morning
+    # Scene 9: The Next Morning
     scene bedroom with fade
     "The next morning..."
     "I woke up still thinking about yesterday."
     "I wondered if Dost had told her father about our idea."
     scene home1 with fade
-    show me_normal at right
-    show madar_normal at left
+    show me_normal at stage_right with dissolve
+    show madar_normal at stage_left with dissolve
     M "Mâdar, do you need help?"
     O "You're awake early, azizam."
     M "I wanted to help with breakfast."
@@ -1388,7 +1415,7 @@ label scene_9:
     play sound "audio/door.mp3"
     $ renpy.pause(1.0)
     O "Someone's at the door."
-    show pedar at center with moveinright
+    show pedar at enter_from_right(0.50)
     D "Salām."
     O "Salām. You're home."
     M "Pedar!"
@@ -1404,8 +1431,9 @@ label scene_9:
             M "Pedar, is everything okay?"
             D "We'll talk when your sister comes."
 
-    hide me_normal
-    show khwahar2_sad at right
+    hide madar_normal with dissolve
+    show khwahar2_sad at stage_right with dissolve
+    show me_normal at stage_left with dissolve
     K "You called me, Pedar?"
     D "Come sit down."
     D "I met your uncle yesterday."
@@ -1414,7 +1442,7 @@ label scene_9:
     D "They want you to marry Farid."
     K "Farid?"
     hide me_normal
-    show me_shocked at right
+    show me_shocked at stage_left with dissolve
     M "Our cousin Farid?"
     D "Yes."
     K "But... I barely know him."
@@ -1426,8 +1454,8 @@ label scene_9:
     D "I really do."
     K "..."
     D "We'll discuss it again."
-    hide khwahar_sad
-    show khwahar_cry at right
+    hide khwahar2_sad
+    show khwahar_cry at stage_right with dissolve
     menu:
         "Sit beside Khwahar":
             M "Khwahar..."
@@ -1441,10 +1469,10 @@ label scene_9:
             M "..."
 
 
-    # scene 10: Truth
+    # Scene 10: Truth
     scene bedroom with fade
-    show me_sad at right
-    show khwahar2_cry at left
+    show me_sad at stage_right with dissolve
+    show khwahar2_cry at stage_left with dissolve
     M "Do you know Farid well?"
     K "Not really."
     K "I've only seen him when our families visit."
@@ -1467,7 +1495,7 @@ label scene_9:
 
     M "What do you want?"
     hide khwahar2_cry
-    show khwahar2_sad at left
+    show khwahar2_sad at stage_left with dissolve
     K "I just wish they would ask me first."
     "Neither of us said anything for a while."
     M "I'm here, Khwahar."
@@ -1526,7 +1554,7 @@ label scene_9:
     M "..."
     K "I don't want you to give up."
     hide me_sad
-    show me_cry at right
+    show me_cry at stage_right with dissolve
     K "But wanting something doesn't mean people will let you have it."
     menu:
         "Ask what you can do":
@@ -1556,15 +1584,15 @@ label scene_9:
     hide me_cry
 
 
-    # scene 10: six months later
+    # Scene 11: Six Months Later
     scene black with fade
     "Six months later..."
     "A lot had changed since that night."
     "She is 13....."
     "Today was Khwahar's wedding."
     scene home1 with fade
-    show me_burkha at right
-    show madar_burkha at left
+    show me_burkha at stage_right with dissolve
+    show madar_burkha at stage_left with dissolve
     O "Azizam, come here."
     M "Yes, Mâdar?"
     O "Help me with these flowers, please."
@@ -1583,8 +1611,8 @@ label scene_9:
 
     O "Could you check on your sister?"
     scene bedroom with fade
-    show khwahar_bride at right
-    show me_burkha at left
+    show khwahar_bride at stage_right with dissolve
+    show me_burkha at stage_left with dissolve
     M "Khwahar?"
     K "Hmm?"
     M "You look..."
@@ -1636,12 +1664,12 @@ label scene_9:
             M "I'll miss you."
             K "I'll miss you too."
 
-    hide khwahar_bride
-    hide me_burkha
+    hide khwahar_bride with dissolve
+    hide me_burkha with dissolve
     scene home1 with fade
-    show khwahar_bride at center
-    show me_burkha at right
-    show madar_burkha at left
+    show madar_burkha at stage_left with dissolve
+    show khwahar_bride at stage_center with dissolve
+    show me_burkha at stage_right with dissolve
     D "Everyone is waiting."
     K "I'm coming, Pedar."
     D "You look beautiful, daughter."
@@ -1680,18 +1708,18 @@ label scene_9:
 
     "People began calling for her again."
     "And just like that, Khwahar walked towards the room full of guests."
-    hide khwahar_bride
-    hide me_burkha
-    hide madar_burkha
+    hide khwahar_bride with dissolve
+    hide me_burkha with dissolve
+    hide madar_burkha with dissolve
     scene black with fade
-    show me_burkha at center
+    show me_burkha at stage_center with dissolve
     "The house was full of people celebrating."
     "Everyone was smiling and congratulating our family."
     "I wondered if this was what my future would look like too."
     "Khwahar had once dreamed of seeing the world."
     "And I still wanted to study."
     "But what would happen when my turn came?"
-    hide me_burkha
+    hide me_burkha with dissolve
     scene black with fade
     "Shouldn't everyone with the same dreams get the same opportunities?"
     "Does skills and intelligence see gender?"
